@@ -1,0 +1,759 @@
+{
+  "kind": "event",
+  "data": {
+    "api_id": "evt-KRoHzdQkv1dCLJO",
+    "accepts_usdc_for_usd": false,
+    "calendar": {
+      "access_level": "public",
+      "api_id": "cal-iHkz5obZdong4ta",
+      "avatar_url": "https://images.lumacdn.com/calendars/xr/7f18c463-5d43-43e7-b29a-86257cee3616.png",
+      "coordinate": {
+        "longitude": -122.419416,
+        "latitude": 37.77493
+      },
+      "cover_image_url": "https://images.lumacdn.com/calendar-cover-images/66/b7143f5a-fc78-4b23-be48-f35d1191f050.png",
+      "description_short": "55,000 sq ft. for the world's most ambitious and exceptional founders",
+      "end_date": null,
+      "event_submission_restriction": "open",
+      "google_measurement_id": null,
+      "instagram_handle": "fdotinc",
+      "is_blocked": false,
+      "is_verified": false,
+      "launch_status": "launched",
+      "linkedin_handle": "/company/foundersinc",
+      "location": {
+        "city": "San Francisco",
+        "region": "California",
+        "country": "United States",
+        "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+        "timezone": "America/Los_Angeles",
+        "country_code": "US"
+      },
+      "luma_plan": "plus",
+      "luma_plus_active": true,
+      "meta_pixel_id": null,
+      "name": "Founders, Inc. Events",
+      "personal_user_api_id": null,
+      "refund_policy": null,
+      "slug": "fdotinc",
+      "social_image_url": "https://images.lumacdn.com/calendar-cover-images/ps/4c023901-4c44-4b66-ab25-393547019ac5.png",
+      "start_date": null,
+      "stripe_account_id": "acct_1MxyxSCY28hr3bt9",
+      "tax_config": null,
+      "tiktok_handle": null,
+      "tint_color": "#f0f0f0",
+      "track_meta_ads_from_luma": false,
+      "twitter_handle": "fdotinc",
+      "website": "https://f.inc",
+      "youtube_handle": "fdotinc",
+      "is_personal": false,
+      "personal_user": null,
+      "timezone": "America/Los_Angeles",
+      "charges_enabled": true,
+      "payment_methods": []
+    },
+    "meta_pixel_id": null,
+    "coupon": null,
+    "google_measurement_id": null,
+    "contact_host_via_chat": false,
+    "contact_host_thread": null,
+    "stripe_account_id": "acct_1MxyxSCY28hr3bt9",
+    "payment_methods": [],
+    "tax_config": null,
+    "event": {
+      "api_id": "evt-KRoHzdQkv1dCLJO",
+      "calendar_api_id": "cal-iHkz5obZdong4ta",
+      "cover_url": "https://images.lumacdn.com/uploads/6e/dd44edab-1061-4dd5-8810-254ac91e26c4.png",
+      "end_at": "2026-12-04T01:00:00.000Z",
+      "event_type": "independent",
+      "hide_rsvp": false,
+      "location_type": "offline",
+      "name": "Blueprint II Demo Day",
+      "one_to_one": true,
+      "recurrence_id": null,
+      "show_guest_list": false,
+      "social_image_url": "https://images.lumacdn.com/event-social/xk/74b783a7-6bd2-4acf-8c7c-f4fd196fdbc4.png",
+      "start_at": "2026-12-03T20:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "url": "finc-demoday",
+      "user_api_id": "usr-7F2NbEheVn3dhrQ",
+      "visibility": "public",
+      "virtual_info": {
+        "has_access": false
+      },
+      "geo_address_info": {
+        "mode": "obfuscated",
+        "city": "San Francisco",
+        "city_state": "San Francisco, CA",
+        "sublocality": "Fort Mason",
+        "country": "United States",
+        "country_code": "US",
+        "region": "California",
+        "region_short": "CA"
+      },
+      "geo_address_visibility": "guests-only",
+      "coordinate": {
+        "latitude": 37.809268387999104,
+        "longitude": -122.43291580084087
+      },
+      "waitlist_enabled": false,
+      "waitlist_status": "disabled"
+    },
+    "start_at": "2026-12-03T20:30:00.000Z",
+    "guest_data": {
+      "email": null,
+      "name": null,
+      "ticket_key": null,
+      "approval_status": null,
+      "proxy_key": null,
+      "event_tickets": [],
+      "outgoing_transfers": [],
+      "payments": []
+    },
+    "custom_ticket_time": null,
+    "ticket_times": null,
+    "featured_guests": [],
+    "has_available_ticket_types": true,
+    "refund_policy": null,
+    "guest_count": 0,
+    "ticket_count": 0,
+    "hosts": [
+      {
+        "api_id": "usr-7F2NbEheVn3dhrQ",
+        "avatar_url": "https://images.lumacdn.com/uploads/5u/71b4b693-465d-4275-9745-264c81fab0c0.jpg",
+        "bio_short": "",
+        "first_name": "Mike",
+        "last_name": "Shin",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/in/dongjinmshin",
+        "name": "Mike Shin",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "mdjshin",
+        "username": "mdjshin",
+        "website": null,
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-OZFaxGwWaAevIRS",
+        "avatar_url": "https://images.lumacdn.com/avatars/xu/ef696dbc-9c9d-4c3e-8665-bfe907820d0d.jpg",
+        "bio_short": "write checks type shit",
+        "first_name": "Ruslan",
+        "last_name": "",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "Ruslan",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "ruslanjabari",
+        "username": null,
+        "website": null,
+        "youtube_handle": ""
+      },
+      {
+        "api_id": "usr-WPFR05uJzDneeqr",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_41.png",
+        "bio_short": null,
+        "first_name": "Hubert",
+        "last_name": "Thieblot",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/in/hubertthieblot",
+        "name": "Hubert Thieblot",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "hthieblot",
+        "username": "hthieblot",
+        "website": null,
+        "youtube_handle": ""
+      },
+      {
+        "api_id": "usr-uIkzQY4ptE7dRE9",
+        "avatar_url": "https://images.lumacdn.com/avatars/bn/53c3404a-158d-4bee-a2bb-29988c7f4a60",
+        "bio_short": "first checks up to $250k into AI, hardware + robotics at founders, inc + helping founders justmovetosf.com",
+        "first_name": "Adrianna",
+        "last_name": "Lakatos",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/in/adriannalakatos",
+        "name": "Adrianna Lakatos",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "adriannalakatos",
+        "username": null,
+        "website": "https://adriannalakatos.com",
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-RrdLmMnJMTk3ti1",
+        "avatar_url": "https://images.lumacdn.com/avatars/7g/b56d9d96-9ccf-41a9-a545-87cf76c65f3e.jpg",
+        "bio_short": null,
+        "first_name": "Stavan",
+        "last_name": "Patel",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "Stavan Patel",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "stavan",
+        "username": "stavan",
+        "website": null,
+        "youtube_handle": ""
+      },
+      {
+        "api_id": "usr-ZJIgPIq09PCw6j4",
+        "avatar_url": "https://images.lumacdn.com/avatars/ac/8c708ac6-0e0a-419a-900b-6ba36145422b.jpg",
+        "bio_short": "",
+        "first_name": "Aiden",
+        "last_name": "Blumenstein",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "Aiden Blumenstein",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "super8n",
+        "username": null,
+        "website": null,
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-FlqGBy5pQYJ3qvO",
+        "avatar_url": "https://images.lumacdn.com/uploads/b3/65d1e909-9de3-4e0c-aec4-91e033e5dee1.jpg",
+        "bio_short": "Campus Experience @ Founders Inc\n\nI want to help exceptional founders get discovered",
+        "first_name": "haseab",
+        "last_name": "🌵",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/company/foundersinc",
+        "name": "haseab 🌵",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "haseab_",
+        "username": "haseab",
+        "website": null,
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-ZiciRT1yevDx9eC",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_45.png",
+        "bio_short": null,
+        "first_name": "Furqan",
+        "last_name": "Rydhan",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "Furqan Rydhan",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": null,
+        "username": null,
+        "website": null,
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-OlyYUtb3jIpgAsT",
+        "avatar_url": "https://images.lumacdn.com/avatars/48/d96521e3-1b72-40a8-b513-41e3250f27fc.jpg",
+        "bio_short": "",
+        "first_name": "Dante",
+        "last_name": "Lentini",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/in/dantelentini",
+        "name": "Dante",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "dantelentini",
+        "username": "dante",
+        "website": "https://dante.co",
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-W37tkJYW899Zwk1",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_26.png",
+        "bio_short": "Technical Content @ Founders, Inc",
+        "first_name": "Jasjeev",
+        "last_name": "Singh",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "Jasjeev Singh",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": null,
+        "username": null,
+        "website": null,
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-wt07U0ARbJWrSkb",
+        "avatar_url": "https://images.lumacdn.com/uploads/8m/a8c1461f-5a1d-4ac0-a812-38821901259f.png",
+        "bio_short": "Join our Blueprint Cohort:\n\nhttps://f.inc/blueprint",
+        "first_name": "Founders,",
+        "last_name": "Inc.",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/company/foundersinc",
+        "name": "Founders, Inc.",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "fdotinc",
+        "username": "finc",
+        "website": "https://f.inc",
+        "youtube_handle": null
+      }
+    ],
+    "referred_by": null,
+    "cover_image": {
+      "colors": [
+        "#0001a3",
+        "#fefeff",
+        "#6160d1"
+      ],
+      "palette": {
+        "neutral": [
+          {
+            "color": "#0001a3",
+            "percentage": 16.27
+          },
+          {
+            "color": "#fefeff",
+            "percentage": 8.27
+          }
+        ],
+        "vibrant": [
+          {
+            "color": "#6160d1",
+            "percentage": 0.32
+          }
+        ]
+      }
+    },
+    "cover_video": null,
+    "social_image": {
+      "cdn_url": "https://images.lumacdn.com/event-social/xk/74b783a7-6bd2-4acf-8c7c-f4fd196fdbc4.png",
+      "width": 1200,
+      "height": 630,
+      "mime_type": "image/png"
+    },
+    "social_video": null,
+    "sessions": [],
+    "ticket_types": [
+      {
+        "api_id": "ttype-Oaw8OUd2DZFUNwP",
+        "cents": null,
+        "currency": null,
+        "description": "Free. For founders, engineers, researchers, designers, students, and people looking to join a team.",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-KRoHzdQkv1dCLJO",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "9",
+        "name": "Builder / Founder",
+        "require_approval": true,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "free",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 85,
+        "num_guests": 85,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-Ed1OCqpjvIhEgnU",
+        "cents": null,
+        "currency": null,
+        "description": "For angels, VCs, family offices, scouts, and angel founders. Accredited only.",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-KRoHzdQkv1dCLJO",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "95",
+        "name": "Investor",
+        "require_approval": true,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "free",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 426,
+        "num_guests": 426,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-CM1Wl035u1RBfDz",
+        "cents": null,
+        "currency": null,
+        "description": "Free. We'll confirm your press pass.",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-KRoHzdQkv1dCLJO",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "98",
+        "name": "Media / Press",
+        "require_approval": true,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "free",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 8,
+        "num_guests": 8,
+        "spots_remaining": null,
+        "is_disabled": false
+      }
+    ],
+    "featured_infos": [
+      {
+        "type": "discover",
+        "avatar_url": "https://images.lumacdn.com/discovery/sf-icon.png",
+        "tint_color": "#ff6519",
+        "name": "San Francisco",
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name_raw": "San Francisco",
+        "path": "/sf"
+      }
+    ],
+    "categories": [
+      {
+        "api_id": "cat-tech",
+        "description": "Join a hackathon, jam on product design, and meet fellow tinkerers in the industry of tomorrow.",
+        "event_count": 2797,
+        "hero_image_desktop_url": "https://images.lumacdn.com/uploads/lg/3b7cf2a0-077f-40ca-aab8-1a8d07affbd1.png",
+        "icon_url": "https://images.lumacdn.com/uploads/v7/3f6baafa-d90d-4013-9853-0fa10331f796.png",
+        "name": "Tech",
+        "page_title": "Tech Events",
+        "simple_icon_url": "https://images.lumacdn.com/uploads/z8/cb71384a-87a9-4be7-bbdf-1c2d6381d872.png",
+        "slug": "tech",
+        "social_image_url": "https://images.lumacdn.com/uploads/3e/1908a653-edb9-431e-8ecf-b4d61249a446.png",
+        "subscriber_count": 91598,
+        "tint_color": "#5773CF"
+      }
+    ],
+    "ticket_info": {
+      "price": null,
+      "is_free": true,
+      "max_price": null,
+      "is_sold_out": false,
+      "spots_remaining": null,
+      "is_near_capacity": false,
+      "require_approval": true
+    },
+    "registration_availability": "open",
+    "subscribed_to_calendar": false,
+    "collaborating_calendars": [],
+    "event_invite": null,
+    "manager_info": null,
+    "guest_info": null,
+    "host_info": null,
+    "sold_out": false,
+    "locale": "en",
+    "theme_meta": {
+      "theme": "life"
+    },
+    "ticket_transfer_enabled": false,
+    "tint_color": "#01019f",
+    "can_register_for_multiple_tickets": false,
+    "font_title": "new-spirit",
+    "description_mirror": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Blueprint II Demo Day",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "After 10 weeks of building, testing, soldering, and shipping, the ",
+              "type": "text"
+            },
+            {
+              "text": "Blueprint II founders are ready to show what they’ve built.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Join ",
+              "type": "text"
+            },
+            {
+              "text": "Founders Inc. on Thursday, December 3",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " for the Blueprint II Demo Day — an afternoon of ",
+              "type": "text"
+            },
+            {
+              "text": "live demos, frontier technology, and 25 teams building across hardware, robotics, AI, manufacturing, energy, bio, and more.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Schedule",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "12:30 PM — Doors Open",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "1:00 PM — Opening Remarks",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "type": "hard_break"
+            },
+            {
+              "text": "Kickoff from Founders Inc.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "1:30–3:30 PM — Live Pitches",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "type": "hard_break"
+            },
+            {
+              "text": "Rapid-fire, 2-minute pitches from every Blueprint II team. Investors will get a first look at what each company has built before the demo floor opens.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "3:30–4:30 PM — Meet the Founders",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "type": "hard_break"
+            },
+            {
+              "text": "Meet the founders, see the technology up close, and experience live product demos throughout the Founders Inc. campus.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Attendance is by approval only.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "horizontal_rule"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Founders, Inc. backs early-stage founders in emerging tech with first checks and 55,000 sq. ft. of lab space in San Francisco's Fort Mason. We run year-round programs to help ambitious builders go from product to company.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "eth_address_requirement": null,
+    "faqs": null,
+    "name_requirement": "full-name",
+    "phone_number_requirement": "optional",
+    "solana_address_requirement": null,
+    "registration_questions": [
+      {
+        "id": "u6amqhvh",
+        "label": "Company, fund, or affiliation",
+        "required": false,
+        "question_type": "company",
+        "job_title_label": "Job title / role",
+        "collect_job_title": true
+      },
+      {
+        "id": "kx6xso11",
+        "label": "[optional] How did you hear about Blueprint Demo Day?",
+        "options": [
+          "Personal invitation from F.inc by email or DM",
+          "Invited by a friend, founder, or colleague",
+          "Founders, Inc. community / portfolio",
+          "X / Twitter",
+          "LinkedIn",
+          "Newsletter",
+          "Another event or community",
+          "YouTube",
+          "AI search / ChatGPT",
+          "Google or another search engine",
+          "Other"
+        ],
+        "required": false,
+        "question_type": "dropdown"
+      },
+      {
+        "id": "y5jqoz6v",
+        "label": "Who invited or referred you? You can list more than one person, company, or community.",
+        "required": false,
+        "question_type": "text"
+      },
+      {
+        "id": "v67a6fqq",
+        "label": "Any companies or areas you’re especially interested in? Feel free to include any other notes for the team here, too.",
+        "required": false,
+        "question_type": "text"
+      },
+      {
+        "id": "jhdq4w34",
+        "label": "A link where we can learn more about you",
+        "required": false,
+        "question_type": "url"
+      },
+      {
+        "id": "o4g6k0oq",
+        "label": "What are you top 1% in the world at?",
+        "required": false,
+        "question_type": "text"
+      },
+      {
+        "id": "a930lwqb",
+        "label": "LinkedIn",
+        "required": false,
+        "question_type": "linkedin"
+      },
+      {
+        "id": "xpyoj77j",
+        "label": "X (Twitter)",
+        "required": false,
+        "question_type": "twitter"
+      },
+      {
+        "id": "yrjoo4c4",
+        "label": "GitHub",
+        "required": false,
+        "question_type": "github"
+      }
+    ],
+    "prefilled_answers": {},
+    "is_flagged": false,
+    "is_managing_calendar_admin": false,
+    "show_unlock_code_option": false,
+    "has_multiple_ticket_types": true,
+    "membership_tiers": [],
+    "membership_info": null,
+    "waitlist_active": false,
+    "route": null,
+    "featured_city": {
+      "api_id": "discplace-BDj7GNbGlsF7Cka",
+      "slug": "sf",
+      "name": "San Francisco"
+    }
+  }
+}

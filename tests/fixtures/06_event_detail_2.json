@@ -1,0 +1,503 @@
+{
+  "kind": "event",
+  "data": {
+    "api_id": "evt-VEi2piKx5Cw63l1",
+    "accepts_usdc_for_usd": false,
+    "calendar": {
+      "access_level": "public",
+      "api_id": "cal-qJCKF7ct5XX3pwB",
+      "avatar_url": "https://images.lumacdn.com/uploads/j2/c618d7d5-2a6f-4818-8f38-c72bacb496bd.png",
+      "coordinate": null,
+      "cover_image_url": "https://images.lumacdn.com/uploads/pq/670fa810-6d69-4acb-8b75-2c2eb7768f1e.webp",
+      "description_short": "Your product's context layer.",
+      "end_date": null,
+      "event_submission_restriction": "open",
+      "google_measurement_id": null,
+      "instagram_handle": "teamposthog",
+      "is_blocked": false,
+      "is_verified": false,
+      "launch_status": "launched",
+      "linkedin_handle": "/company/posthog",
+      "location": null,
+      "luma_plan": "plus",
+      "luma_plus_active": true,
+      "meta_pixel_id": null,
+      "name": "PostHog",
+      "personal_user_api_id": null,
+      "refund_policy": null,
+      "slug": "posthog",
+      "social_image_url": null,
+      "start_date": null,
+      "stripe_account_id": null,
+      "tax_config": null,
+      "tiktok_handle": "teamposthog",
+      "tint_color": "#feffff",
+      "track_meta_ads_from_luma": false,
+      "twitter_handle": "posthog",
+      "website": "https://posthog.com",
+      "youtube_handle": "posthog",
+      "is_personal": false,
+      "personal_user": null,
+      "timezone": null,
+      "charges_enabled": null,
+      "payment_methods": []
+    },
+    "meta_pixel_id": null,
+    "coupon": null,
+    "google_measurement_id": null,
+    "contact_host_via_chat": false,
+    "contact_host_thread": null,
+    "stripe_account_id": null,
+    "payment_methods": [],
+    "tax_config": null,
+    "event": {
+      "api_id": "evt-VEi2piKx5Cw63l1",
+      "calendar_api_id": "cal-qJCKF7ct5XX3pwB",
+      "cover_url": "https://images.lumacdn.com/uploads/dz/0adae1fb-7c03-46b7-9a25-660e344424e6.png",
+      "end_at": "2026-12-04T04:00:00.000Z",
+      "event_type": "independent",
+      "hide_rsvp": false,
+      "location_type": "offline",
+      "name": "Agentic Code Review Demo Night",
+      "one_to_one": true,
+      "recurrence_id": null,
+      "show_guest_list": false,
+      "social_image_url": "https://images.lumacdn.com/event-social/fa/f71bd1ab-a926-4932-b825-59805e286496.png",
+      "start_at": "2026-12-04T01:00:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "url": "posthog-review-demos",
+      "user_api_id": "usr-4BymTco794X13se",
+      "visibility": "public",
+      "virtual_info": {
+        "has_access": false
+      },
+      "geo_address_info": {
+        "mode": "obfuscated",
+        "city": "San Francisco",
+        "city_state": "San Francisco, CA",
+        "sublocality": "Dogpatch",
+        "country": "United States",
+        "country_code": "US",
+        "region": "California",
+        "region_short": "CA"
+      },
+      "geo_address_visibility": "guests-only",
+      "coordinate": {
+        "latitude": 37.761266764361025,
+        "longitude": -122.38713488607337
+      },
+      "waitlist_enabled": true,
+      "waitlist_status": "enabled"
+    },
+    "start_at": "2026-12-04T01:00:00.000Z",
+    "guest_data": {
+      "email": null,
+      "name": null,
+      "ticket_key": null,
+      "approval_status": null,
+      "proxy_key": null,
+      "event_tickets": [],
+      "outgoing_transfers": [],
+      "payments": []
+    },
+    "custom_ticket_time": null,
+    "ticket_times": null,
+    "featured_guests": [],
+    "has_available_ticket_types": true,
+    "refund_policy": null,
+    "guest_count": 0,
+    "ticket_count": 0,
+    "hosts": [
+      {
+        "api_id": "usr-M9d4sE6IhTepFPl",
+        "avatar_url": "https://images.lumacdn.com/uploads/tb/c45ceda6-11e0-42e8-aa69-8d12dbe286d0.png",
+        "bio_short": "",
+        "first_name": "",
+        "last_name": "",
+        "instagram_handle": null,
+        "is_verified": false,
+        "linkedin_handle": "/company/greptile",
+        "name": "Greptile",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "greptile",
+        "username": "greptile",
+        "website": "https://www.greptile.com",
+        "youtube_handle": null
+      },
+      {
+        "api_id": "usr-GWjTnqThaaNQFho",
+        "avatar_url": "https://images.lumacdn.com/uploads/bs/a24a226d-0d51-4294-a085-89bcd76c599f.png",
+        "bio_short": "",
+        "first_name": "",
+        "last_name": "",
+        "instagram_handle": "teamposthog",
+        "is_verified": false,
+        "linkedin_handle": null,
+        "name": "PostHog",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": "PostHog",
+        "username": null,
+        "website": null,
+        "youtube_handle": null
+      }
+    ],
+    "referred_by": null,
+    "cover_image": {
+      "colors": [
+        "#6a4cff",
+        "#fdfdfe",
+        "#2f0702",
+        "#9bb64a"
+      ],
+      "palette": {
+        "neutral": [
+          {
+            "color": "#2f0702",
+            "percentage": 7
+          },
+          {
+            "color": "#fdfdfe",
+            "percentage": 22.02
+          }
+        ],
+        "vibrant": [
+          {
+            "color": "#6a4cff",
+            "percentage": 50.83
+          },
+          {
+            "color": "#eb4311",
+            "percentage": 2.78
+          },
+          {
+            "color": "#9bb64a",
+            "percentage": 3.8
+          }
+        ]
+      }
+    },
+    "cover_video": null,
+    "social_image": {
+      "cdn_url": "https://images.lumacdn.com/event-social/fa/f71bd1ab-a926-4932-b825-59805e286496.png",
+      "width": 1200,
+      "height": 630,
+      "mime_type": "image/png"
+    },
+    "social_video": null,
+    "sessions": [],
+    "ticket_types": [
+      {
+        "api_id": "ttype-RmmrAjPCEoXBFAP",
+        "cents": null,
+        "currency": null,
+        "description": null,
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-VEi2piKx5Cw63l1",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "6",
+        "name": "Standard",
+        "require_approval": true,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "free",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 260,
+        "num_guests": 260,
+        "spots_remaining": null,
+        "is_disabled": false
+      }
+    ],
+    "featured_infos": [
+      {
+        "type": "discover",
+        "avatar_url": "https://images.lumacdn.com/discovery/sf-icon.png",
+        "tint_color": "#ff6519",
+        "name": "San Francisco",
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name_raw": "San Francisco",
+        "path": "/sf"
+      }
+    ],
+    "categories": [
+      {
+        "api_id": "cat-ai",
+        "description": "Join a hackathon, learn about LLMs and prompt engineering, or connect with other AI practitioners.",
+        "event_count": 2995,
+        "hero_image_desktop_url": "https://images.lumacdn.com/uploads/42/5719a861-c421-4624-a9dc-8b8b73e3cf57.png",
+        "icon_url": "https://images.lumacdn.com/uploads/0z/c1143c0e-a2ab-4434-b82b-80b0ba3ec2f0.png",
+        "name": "AI",
+        "page_title": "AI Events",
+        "simple_icon_url": "https://images.lumacdn.com/uploads/2g/4121b0fa-bd9e-4a50-ad85-cf0000b6d919.png",
+        "slug": "ai",
+        "social_image_url": "https://images.lumacdn.com/uploads/c1/486065e1-2511-4577-a0e0-5eb683d38a3d.png",
+        "subscriber_count": 118489,
+        "tint_color": "#D96D9B"
+      }
+    ],
+    "ticket_info": {
+      "price": null,
+      "is_free": true,
+      "max_price": null,
+      "is_sold_out": false,
+      "spots_remaining": 40,
+      "is_near_capacity": false,
+      "require_approval": true
+    },
+    "registration_availability": "open",
+    "subscribed_to_calendar": false,
+    "collaborating_calendars": [],
+    "event_invite": null,
+    "manager_info": null,
+    "guest_info": null,
+    "host_info": null,
+    "sold_out": false,
+    "locale": "en",
+    "theme_meta": {
+      "theme": "ascii-light"
+    },
+    "ticket_transfer_enabled": false,
+    "tint_color": "#694cfd",
+    "can_register_for_multiple_tickets": false,
+    "font_title": "google",
+    "description_mirror": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Calling all Bay Area builders, the floor is yours: demo your agentic code review loops and automations helping you ship quality products faster and cheaper.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sign up to demo how you review, test, and debug with AI agents. From catching bugs in agent-written PRs to cheaper CI runs and monitoring code in production.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "After demos, we'll host a roundtable discussion with team members from ",
+              "type": "text"
+            },
+            {
+              "text": "PostHog",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://posthog.com"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " and ",
+              "type": "text"
+            },
+            {
+              "text": "Greptile",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://greptile.com"
+                  }
+                }
+              ]
+            },
+            {
+              "text": " for demo feedback and discussing hot topics.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Schedule:",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bullet_list",
+          "content": [
+            {
+              "type": "list_item",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "5:00 - 5:30 pm: Check-in, arrivals, food",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "list_item",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "5:30 - 6:30 pm: Agent Demos",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "list_item",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "6:40 - 7:00 pm: Roundtable discussion with ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "PostHog",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "https://posthog.com"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": " and ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "Greptile",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "link",
+                          "attrs": {
+                            "href": "https://greptile.com"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "text": " team members",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "list_item",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "7:00 - 8:00 pm: Casual networking",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Demos, food, and merch provided.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "eth_address_requirement": null,
+    "faqs": null,
+    "name_requirement": "full-name",
+    "phone_number_requirement": null,
+    "solana_address_requirement": null,
+    "registration_questions": [
+      {
+        "id": "8nodatqa",
+        "label": "Company/role",
+        "required": true,
+        "question_type": "company",
+        "collect_job_title": false
+      },
+      {
+        "id": "fev2rbqw",
+        "label": "What is your LinkedIn profile?",
+        "required": true,
+        "question_type": "linkedin"
+      },
+      {
+        "id": "2xqau8i2",
+        "label": "Would you like to demo? If so, what would you demo?",
+        "required": false,
+        "question_type": "text"
+      },
+      {
+        "id": "okclui1l",
+        "label": "How did you hear about this event?",
+        "required": false,
+        "question_type": "text"
+      }
+    ],
+    "prefilled_answers": {},
+    "is_flagged": false,
+    "is_managing_calendar_admin": false,
+    "show_unlock_code_option": false,
+    "has_multiple_ticket_types": false,
+    "membership_tiers": [],
+    "membership_info": null,
+    "waitlist_active": false,
+    "route": null,
+    "featured_city": {
+      "api_id": "discplace-BDj7GNbGlsF7Cka",
+      "slug": "sf",
+      "name": "San Francisco"
+    }
+  }
+}

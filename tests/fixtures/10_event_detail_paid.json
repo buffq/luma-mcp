@@ -1,0 +1,547 @@
+{
+  "kind": "event",
+  "data": {
+    "api_id": "evt-j8cClM9ecwcrLRY",
+    "accepts_usdc_for_usd": false,
+    "calendar": {
+      "access_level": "public",
+      "api_id": "cal-Stezg5BU1geeZRF",
+      "avatar_url": "https://images.lumacdn.com/uploads/2b/566edab4-a715-4d54-94b1-c7e263e27348.png",
+      "coordinate": {
+        "longitude": -122.41941550000001,
+        "latitude": 37.7749295
+      },
+      "cover_image_url": "https://images.lumacdn.com/uploads/3j/5a0b0d31-7eb7-45be-a562-5f96d6762341.png",
+      "description_short": "",
+      "end_date": null,
+      "event_submission_restriction": "open",
+      "google_measurement_id": null,
+      "instagram_handle": null,
+      "is_blocked": false,
+      "is_verified": false,
+      "launch_status": "launched",
+      "linkedin_handle": "/in/tracyswedlow",
+      "location": {
+        "city": "San Francisco",
+        "region": "California",
+        "country": "United States",
+        "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+        "timezone": "America/Los_Angeles",
+        "country_code": "US"
+      },
+      "luma_plan": "free",
+      "luma_plus_active": false,
+      "meta_pixel_id": null,
+      "name": "What's Happening at TV of Tomorrow (TVOT)?",
+      "personal_user_api_id": null,
+      "refund_policy": null,
+      "slug": "tvoftomorrow",
+      "social_image_url": null,
+      "start_date": null,
+      "stripe_account_id": "acct_1GoJCTGwn49f8flf",
+      "tax_config": null,
+      "tiktok_handle": null,
+      "tint_color": "#146AEB",
+      "track_meta_ads_from_luma": false,
+      "twitter_handle": null,
+      "website": "https://tvotshow.com",
+      "youtube_handle": "tvoftomorrow",
+      "is_personal": false,
+      "personal_user": null,
+      "timezone": "America/Los_Angeles",
+      "charges_enabled": true,
+      "payment_methods": []
+    },
+    "meta_pixel_id": null,
+    "coupon": null,
+    "google_measurement_id": null,
+    "contact_host_via_chat": false,
+    "contact_host_thread": null,
+    "stripe_account_id": "acct_1GoJCTGwn49f8flf",
+    "payment_methods": [],
+    "tax_config": null,
+    "event": {
+      "api_id": "evt-j8cClM9ecwcrLRY",
+      "calendar_api_id": "cal-Stezg5BU1geeZRF",
+      "cover_url": "https://images.lumacdn.com/uploads/m0/8bf303db-0b04-40e9-9147-a80d74d32979.png",
+      "end_at": "2026-12-04T01:00:00.000Z",
+      "event_type": "independent",
+      "hide_rsvp": false,
+      "location_type": "offline",
+      "name": "TVOT SF 2026",
+      "one_to_one": true,
+      "recurrence_id": null,
+      "show_guest_list": false,
+      "social_image_url": "https://images.lumacdn.com/event-social/uw/328482cf-ab88-4ff7-a6c6-a6f7f090993c.png",
+      "start_at": "2026-12-02T16:30:00.000Z",
+      "timezone": "America/Los_Angeles",
+      "url": "157p7eem",
+      "user_api_id": "usr-C5FOPoUZtKGXVT4",
+      "visibility": "public",
+      "virtual_info": {
+        "has_access": false
+      },
+      "geo_address_info": {
+        "city": "San Francisco",
+        "type": "google",
+        "region": "California",
+        "address": "103 Montgomery St",
+        "country": "United States",
+        "place_id": "Ei8xMDMgTW9udGdvbWVyeSBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMjksIFVTQSIwEi4KFAoSCdGmPNLZhoWAEalAroB3SaPHEGcqFAoSCWtulzPYhoWAEQdwI0mQz6Zc",
+        "localized": null,
+        "city_state": "San Francisco, CA",
+        "description": "",
+        "sublocality": "Main Post",
+        "country_code": "US",
+        "full_address": "103 Montgomery St, San Francisco, CA 94129, USA",
+        "region_short": "CA",
+        "short_address": "103 Montgomery St, San Francisco",
+        "place_coordinate": null,
+        "apple_maps_place_id": null,
+        "mode": "shown"
+      },
+      "geo_address_visibility": "public",
+      "coordinate": {
+        "longitude": -122.45859870000001,
+        "latitude": 37.8008241
+      },
+      "waitlist_enabled": false,
+      "waitlist_status": "disabled"
+    },
+    "start_at": "2026-12-02T16:30:00.000Z",
+    "guest_data": {
+      "email": null,
+      "name": null,
+      "ticket_key": null,
+      "approval_status": null,
+      "proxy_key": null,
+      "event_tickets": [],
+      "outgoing_transfers": [],
+      "payments": []
+    },
+    "custom_ticket_time": null,
+    "ticket_times": null,
+    "featured_guests": [],
+    "has_available_ticket_types": true,
+    "refund_policy": null,
+    "guest_count": 0,
+    "ticket_count": 0,
+    "hosts": [
+      {
+        "api_id": "usr-C5FOPoUZtKGXVT4",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_28.png",
+        "bio_short": null,
+        "first_name": "Tracy",
+        "last_name": "Swedlow",
+        "instagram_handle": "Tracyswedlow",
+        "is_verified": false,
+        "linkedin_handle": "/in/TRACYSWEDLOW",
+        "name": "Tracy Swedlow",
+        "tiktok_handle": null,
+        "timezone": "America/Los_Angeles",
+        "twitter_handle": null,
+        "username": null,
+        "website": null,
+        "youtube_handle": null
+      }
+    ],
+    "referred_by": null,
+    "cover_image": {
+      "colors": [
+        "#08081d",
+        "#fefefe",
+        "#bc31a9",
+        "#f62a3b"
+      ],
+      "palette": {
+        "neutral": [
+          {
+            "color": "#08081d",
+            "percentage": 53.1
+          },
+          {
+            "color": "#fefefe",
+            "percentage": 11.35
+          }
+        ],
+        "vibrant": [
+          {
+            "color": "#3b36f3",
+            "percentage": 5.83
+          },
+          {
+            "color": "#f62a3b",
+            "percentage": 0.64
+          },
+          {
+            "color": "#bc31a9",
+            "percentage": 4.07
+          }
+        ]
+      }
+    },
+    "cover_video": null,
+    "social_image": {
+      "cdn_url": "https://images.lumacdn.com/event-social/uw/328482cf-ab88-4ff7-a6c6-a6f7f090993c.png",
+      "width": 1200,
+      "height": 630,
+      "mime_type": "image/png"
+    },
+    "social_video": null,
+    "sessions": [],
+    "ticket_types": [
+      {
+        "api_id": "ttype-RMHNRK6SfyBntdZ",
+        "cents": 87500,
+        "currency": "usd",
+        "description": "",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-j8cClM9ecwcrLRY",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "4",
+        "name": "Super Early Bird",
+        "require_approval": false,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "fiat-price",
+        "valid_end_at": "2026-09-01T06:59:59.000Z",
+        "valid_start_at": null,
+        "num_tickets_registered": 4,
+        "num_guests": 4,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-Wo5cfSxvSmRGvqZ",
+        "cents": 107500,
+        "currency": "usd",
+        "description": "Ended September 30th",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-j8cClM9ecwcrLRY",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "8",
+        "name": "Early Bird",
+        "require_approval": false,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "fiat-price",
+        "valid_end_at": "2026-10-01T06:59:59.000Z",
+        "valid_start_at": null,
+        "num_tickets_registered": 0,
+        "num_guests": 0,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-monwnDWFKvT6dTh",
+        "cents": 127500,
+        "currency": "usd",
+        "description": "",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-j8cClM9ecwcrLRY",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "95",
+        "name": "Advance",
+        "require_approval": false,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "fiat-price",
+        "valid_end_at": "2026-11-01T06:59:00.000Z",
+        "valid_start_at": null,
+        "num_tickets_registered": 2,
+        "num_guests": 2,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-hKawKpxA6MybEjo",
+        "cents": 147500,
+        "currency": "usd",
+        "description": "",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-j8cClM9ecwcrLRY",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "98",
+        "name": "Regular",
+        "require_approval": false,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "fiat-price",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 19,
+        "num_guests": 19,
+        "spots_remaining": null,
+        "is_disabled": false
+      },
+      {
+        "api_id": "ttype-ouEMEwEnHdCqAGR",
+        "cents": 167500,
+        "currency": "usd",
+        "description": "",
+        "end_at": null,
+        "ethereum_token_requirements": [],
+        "event_api_id": "evt-j8cClM9ecwcrLRY",
+        "is_flexible": false,
+        "is_hidden": false,
+        "max_capacity": null,
+        "max_per_guest": null,
+        "membership_restriction": null,
+        "min_cents": null,
+        "position": "99",
+        "name": "On-Site",
+        "require_approval": false,
+        "start_at": null,
+        "time_window_name_format": null,
+        "timezone": null,
+        "tint_color": null,
+        "type": "fiat-price",
+        "valid_end_at": null,
+        "valid_start_at": null,
+        "num_tickets_registered": 2,
+        "num_guests": 2,
+        "spots_remaining": null,
+        "is_disabled": false
+      }
+    ],
+    "featured_infos": [],
+    "categories": [
+      {
+        "api_id": "cat-ai",
+        "description": "Join a hackathon, learn about LLMs and prompt engineering, or connect with other AI practitioners.",
+        "event_count": 3001,
+        "hero_image_desktop_url": "https://images.lumacdn.com/uploads/42/5719a861-c421-4624-a9dc-8b8b73e3cf57.png",
+        "icon_url": "https://images.lumacdn.com/uploads/0z/c1143c0e-a2ab-4434-b82b-80b0ba3ec2f0.png",
+        "name": "AI",
+        "page_title": "AI Events",
+        "simple_icon_url": "https://images.lumacdn.com/uploads/2g/4121b0fa-bd9e-4a50-ad85-cf0000b6d919.png",
+        "slug": "ai",
+        "social_image_url": "https://images.lumacdn.com/uploads/c1/486065e1-2511-4577-a0e0-5eb683d38a3d.png",
+        "subscriber_count": 118497,
+        "tint_color": "#D96D9B"
+      }
+    ],
+    "ticket_info": {
+      "price": {
+        "cents": 147500,
+        "currency": "usd",
+        "is_flexible": false
+      },
+      "is_free": false,
+      "max_price": {
+        "cents": 167500,
+        "currency": "usd"
+      },
+      "is_sold_out": false,
+      "spots_remaining": null,
+      "is_near_capacity": false,
+      "require_approval": false
+    },
+    "registration_availability": "open",
+    "subscribed_to_calendar": false,
+    "collaborating_calendars": [],
+    "event_invite": null,
+    "manager_info": null,
+    "guest_info": null,
+    "host_info": null,
+    "sold_out": false,
+    "locale": "en",
+    "theme_meta": {
+      "theme": "legacy"
+    },
+    "ticket_transfer_enabled": false,
+    "tint_color": "#09081d",
+    "can_register_for_multiple_tickets": true,
+    "font_title": null,
+    "description_mirror": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TVOT Returns to San Francisco:  December 2nd-3rd in the Presidio National Park",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "MORE INFO: https://tvotshow.com",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "--AI’s Impact on TV and Advertising Expected to Be a Major Discussion Topic at TVOT SF 2026",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ITVT/TVOT is pleased to announce that the next TV of Tomorrow Show, TVOT SF 2026, will take place in San Francisco in ",
+              "type": "text"
+            },
+            {
+              "text": "THE PRESIDIO",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", December 2nd and 3rd.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Building on our recent Montreal show, at which AI and its unprecedented impact on all aspects of the television business (media buying, creative versioning, audience measurement, data analysis, programming production and distribution, UI/UX, shoppable and beyond) emerged as a central theme, TVOT SF 2026 will maintain  and sharpen this focus, taking advantage of San Francisco’s unique status as the undisputed global epicenter of the AI industry, in order to encourage cross-pollination and collaboration between the television and advertising thought leaders who attend TVOT and the City’s burgeoning community of AI innovators.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In fact, the event will take place at ",
+              "type": "text"
+            },
+            {
+              "text": "The House",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": ", a facility in San Francisco’s beautiful ",
+              "type": "text"
+            },
+            {
+              "text": "Presidio National Park",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ]
+            },
+            {
+              "text": " that has become a central hub for that community, hosting many of the key collaborations, competitions and hackathons that drive AI innovation in the City and beyond.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TVOT stands out from the crowd not only through the quality of its speakers, but through the access it provides to those leaders.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "An intimate and highly social event, packed with the visionaries and influencers who are creating the television of tomorrow, TVOT is designed from the ground up to facilitate meetings and productive conversations, and thereby to catalyze deals, partnerships and collaborations.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "eth_address_requirement": null,
+    "faqs": null,
+    "name_requirement": "full-name",
+    "phone_number_requirement": "required",
+    "solana_address_requirement": null,
+    "registration_questions": [
+      {
+        "id": "321u894i",
+        "label": "What company do you work for?",
+        "required": true,
+        "question_type": "company",
+        "job_title_label": "What is your job title?",
+        "collect_job_title": true
+      },
+      {
+        "id": "r2qq0h93",
+        "label": "What's your job title?",
+        "required": true,
+        "question_type": "text"
+      },
+      {
+        "id": "f9w256cj",
+        "label": "What is your LinkedIn profile?",
+        "required": false,
+        "question_type": "linkedin"
+      }
+    ],
+    "prefilled_answers": {},
+    "is_flagged": false,
+    "is_managing_calendar_admin": false,
+    "show_unlock_code_option": false,
+    "has_multiple_ticket_types": true,
+    "membership_tiers": [],
+    "membership_info": null,
+    "waitlist_active": false,
+    "route": null,
+    "featured_city": null
+  }
+}

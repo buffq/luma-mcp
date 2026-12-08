@@ -1,0 +1,2543 @@
+{
+  "entries": [
+    {
+      "api_id": "evt-P9VASnoWdpb1lZz",
+      "event": {
+        "api_id": "evt-P9VASnoWdpb1lZz",
+        "calendar_api_id": "cal-SL9Oq3QrBFCS35G",
+        "cover_url": "https://images.lumacdn.com/uploads/iz/0b96b2bb-4f2a-4f9c-b886-d5dce0b2eb71.png",
+        "end_at": "2026-12-05T04:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Baharak Khaleghi: Don't Look at Me",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/bq/dca7e94c-b2e2-471e-9790-dabacca0e39c.png",
+        "start_at": "2026-12-05T02:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "5d6ysyxi",
+        "user_api_id": "usr-Szohwc4jN7kLXVB",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "James Flood Building",
+          "country": "United States",
+          "place_id": "ChIJA5OA_YWAhYARVtHF4bj9Byc",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "Suite 900",
+          "sublocality": "Union Square",
+          "country_code": "US",
+          "full_address": "James Flood Building, 870 Market St, San Francisco, CA 94102, USA",
+          "region_short": "CA",
+          "short_address": "Flood Building, 870 Market St, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.785111799999996,
+            "longitude": -122.4072055
+          },
+          "apple_maps_place_id": "I2F7D414719EC9BFA",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.4072055,
+          "latitude": 37.785111799999996
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#f0f0f0",
+          "#101214",
+          "#f14416"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#101214",
+              "percentage": 25.76
+            },
+            {
+              "color": "#f0f0f0",
+              "percentage": 28.95
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#f14416",
+              "percentage": 3.05
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-SL9Oq3QrBFCS35G",
+        "avatar_url": "https://images.lumacdn.com/uploads/nz/26cb8b13-f957-4ec9-9259-2ff1e9c7b704.png",
+        "coordinate": {
+          "longitude": -122.41941550000001,
+          "latitude": 37.7749295
+        },
+        "cover_image_url": null,
+        "description_short": "",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "sf.mass",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+          "timezone": "America/Los_Angeles",
+          "country_code": "US"
+        },
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "MASS Arts",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "mass.arts",
+        "social_image_url": null,
+        "start_date": null,
+        "stripe_account_id": null,
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#111313",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": "1stSnub",
+        "website": null,
+        "youtube_handle": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "America/Los_Angeles"
+      },
+      "start_at": "2026-12-05T02:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-Szohwc4jN7kLXVB",
+          "avatar_url": "https://images.lumacdn.com/avatars/we/b89fc12a-f516-45e6-9369-45cb516eae5d.jpg",
+          "bio_short": "",
+          "first_name": "Gage",
+          "last_name": "Olesen",
+          "instagram_handle": "1snub",
+          "is_verified": false,
+          "linkedin_handle": "/in/gage-olesen-3964552a2",
+          "name": "Gage Olesen",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "1stsnub",
+          "username": null,
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-aoNGwD41cfkvMDq",
+          "avatar_url": "https://images.lumacdn.com/avatars/ez/e7eabc06-3939-4873-9b7b-2a8ad5b834b4.jpg",
+          "bio_short": "",
+          "first_name": "Nicole",
+          "last_name": "Klau Ibarra",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/nicole-klau-ibarra",
+          "name": "Nicole Klau Ibarra",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-h4OV2yjqAnKDYX5",
+          "avatar_url": "https://images.lumacdn.com/uploads/7u/641d476e-928f-42ff-baa6-28f3ba6f18a4.png",
+          "bio_short": "Civic infrastructure for technology, arts, science, and culture in San Francisco. \n\nPublic Good for Human Flourishing is the guiding light.",
+          "first_name": "Apollo",
+          "last_name": "Commons",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/judy-zhou-6b9088419",
+          "name": "Apollo Commons",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "apollocommons",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-jGAG2PF7DNg67UH",
+          "avatar_url": "https://images.lumacdn.com/avatars/1p/52b38181-2971-4f2b-9b91-b1a58ec1171a.jpg",
+          "bio_short": "Founder of Learning Layer Labs. Dedicated to reducing Tech Anxiety through education that connects the audience to their world.",
+          "first_name": "Devinder",
+          "last_name": "Sodhi (LLL)",
+          "instagram_handle": "learninglayerlabs",
+          "is_verified": false,
+          "linkedin_handle": "/in/devindersodhi",
+          "name": "Devinder Sodhi (LLL)",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "devsodhi",
+          "username": "devsodhirao",
+          "website": "https://www.learninglayer.ai",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-LywFVLeQj9T0hBj",
+          "avatar_url": "https://images.lumacdn.com/avatars/sc/86ddfb58-90c6-40ed-8334-aff057ef1f92",
+          "bio_short": "",
+          "first_name": "Judy",
+          "last_name": "Zhou",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Judy Zhou",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "judy",
+          "website": null,
+          "youtube_handle": ""
+        }
+      ],
+      "guest_count": 248,
+      "ticket_count": 248,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": 752,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [
+        {
+          "api_id": "usr-jDHkFc5DgDhZmib",
+          "avatar_url": "https://images.lumacdn.com/avatars/04/1a622080-061d-45f5-9d77-c2808b814f3e",
+          "bio_short": "",
+          "first_name": "Yan",
+          "last_name": "Liu",
+          "instagram_handle": "yanqliu",
+          "is_verified": false,
+          "linkedin_handle": "/in/yanqliu",
+          "name": "Yan Liu",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "nowherelikenow",
+          "username": "yanliu",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-QMEGu8jr4mCwny6",
+          "avatar_url": "https://images.lumacdn.com/avatars/r8/cd342c51-709b-411a-b6a0-3399168c3166",
+          "bio_short": null,
+          "first_name": "Sherwin",
+          "last_name": "Lee",
+          "instagram_handle": "surewinlee",
+          "is_verified": false,
+          "linkedin_handle": "/in/Sherwinklee",
+          "name": "Sherwin Lee",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "surewinlee",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-OX8i5GDpSMzMGO0",
+          "avatar_url": "https://images.lumacdn.com/avatars/tm/1388f450-527d-4f4d-a421-41eea9a74fbc",
+          "bio_short": "Web3 Founder, VideCoding, Blockchain for Art, Ecology, Social Justice, carbon footprint & sequestration, & WEB3 business plus products.",
+          "first_name": "Allen",
+          "last_name": "Barth",
+          "instagram_handle": "allenbarth",
+          "is_verified": false,
+          "linkedin_handle": "/in/allenbarth",
+          "name": "Allen Barth (he/him)",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "AllenBarth",
+          "username": "AllenBarth",
+          "website": "https://farcaster.com/allenbarth",
+          "youtube_handle": "allenbarth"
+        },
+        {
+          "api_id": "usr-t5oHFpDNUyFH9oY",
+          "avatar_url": "https://images.lumacdn.com/avatars/xv/22f6f592-b412-4e90-b037-a95bcb16cf4e.jpg",
+          "bio_short": "Serial Entrepreneur, Tech Investor, Advisor, Mentor, Film Enthusiast ...",
+          "first_name": "Patrese",
+          "last_name": "Eibl",
+          "instagram_handle": "v2globaltech",
+          "is_verified": false,
+          "linkedin_handle": "/in/patrickeibl",
+          "name": "Patrick Eibl",
+          "tiktok_handle": "patresemarese",
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "patrickeibl",
+          "username": "patrese",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-x4x2aPSL73SCEkI",
+          "avatar_url": "https://images.lumacdn.com/avatars/e1/ddfc838a-ed23-4ec8-8b41-9c8eb7c22ce3.jpg",
+          "bio_short": "Co-founder and CTO, NYU Courant grad, likes yoga, reading and spicy food",
+          "first_name": "Deborah",
+          "last_name": "Jacob",
+          "instagram_handle": "isthatdebbiej",
+          "is_verified": false,
+          "linkedin_handle": "/in/deborahjacob",
+          "name": "Deborah",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "isthatdebbiej",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-XQ86uq5zGcPChck",
+          "avatar_url": "https://images.lumacdn.com/avatars/sf/cf6172dc-1f89-442c-a313-f2c2681cd732.jpg",
+          "bio_short": "",
+          "first_name": "Michelle",
+          "last_name": "Isaacs",
+          "instagram_handle": "michelleri123",
+          "is_verified": false,
+          "linkedin_handle": "/in/michelle-isaacs",
+          "name": "Michelle I",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-4YGgH7H7MT32aAf",
+          "avatar_url": "https://images.lumacdn.com/uploads/zi/da044231-8319-49f9-89ce-0ee7706a3e86.png",
+          "bio_short": "Infra for contract intelligence",
+          "first_name": "George",
+          "last_name": "Unsworth",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/georgeunsworth",
+          "name": "George Unsworth",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "gunsworth",
+          "website": "https://harla.ai",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-Ui5wnHFSbvPHBJQ",
+          "avatar_url": "https://images.lumacdn.com/uploads/8r/788c0f5d-61a6-416b-88ba-57a7f5723ea1.jpg",
+          "bio_short": "",
+          "first_name": "Gigi",
+          "last_name": "Shan",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/gracegaobu",
+          "name": "Jade",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-QQaSHnZ7PGiDeN3",
+          "avatar_url": "https://images.lumacdn.com/uploads/5e/0997f4a7-43b0-41dd-8a2a-26fd137ee11c.jpg",
+          "bio_short": "@hmx.music\nvocalist, drummer, composer-producer",
+          "first_name": "Miaoxuan",
+          "last_name": "Huang",
+          "instagram_handle": "hmx.music",
+          "is_verified": false,
+          "linkedin_handle": "/in/mx-h",
+          "name": "Miaoxuan",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-tM33fHEo91WgdaK",
+          "avatar_url": "https://images.lumacdn.com/avatars/wk/52a00986-c6bc-408f-8259-1a3fba8af531.jpg",
+          "bio_short": "Bridging real estate development and capital strategy",
+          "first_name": "Bernice",
+          "last_name": "Yu",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/bernicebyu",
+          "name": "Bernice Yu",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-smZV50dT5RFhcmJ",
+      "event": {
+        "api_id": "evt-smZV50dT5RFhcmJ",
+        "calendar_api_id": "cal-Y9fhUucfWDHSgaf",
+        "cover_url": "https://images.lumacdn.com/event-covers/bq/19fe091c-8e59-4743-8ccd-ade93137b31e.png",
+        "end_at": "2026-12-05T18:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Builders who Run SF — 5K",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ue/05e8163d-c59b-4030-aa0b-1fc8a1328327.png",
+        "start_at": "2026-12-05T17:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "llikl9s7",
+        "user_api_id": "usr-HsjNIMbMBDAkfGG",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "San Francisco",
+          "city_state": "San Francisco, CA",
+          "sublocality": "Embarcadero",
+          "country": "United States",
+          "country_code": "US",
+          "region": "California",
+          "region_short": "CA"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 37.79615428224943,
+          "longitude": -122.39549561778689
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#fef4eb",
+          "#090609",
+          "#f07822",
+          "#22627d"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#090609",
+              "percentage": 7.86
+            },
+            {
+              "color": "#fef4eb",
+              "percentage": 76.5
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#db3f1c",
+              "percentage": 1.77
+            },
+            {
+              "color": "#f07822",
+              "percentage": 1.8
+            },
+            {
+              "color": "#22627d",
+              "percentage": 1.18
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Y9fhUucfWDHSgaf",
+        "avatar_url": "https://images.lumacdn.com/calendars/3i/6b80694c-7c34-4c00-8760-d5154c9f9257.png",
+        "coordinate": {
+          "longitude": -122.419416,
+          "latitude": 37.77493
+        },
+        "cover_image_url": "https://images.lumacdn.com/calendar-cover-images/15/8729976b-bd3a-4abb-866e-8189c2ea9343.png",
+        "description_short": "",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "solofounding",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": "/company/solo-founders",
+        "location": {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+          "timezone": "America/Los_Angeles",
+          "country_code": "US"
+        },
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "Solo Founders",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "solo-founders",
+        "social_image_url": "https://images.lumacdn.com/calendar-cover-images/2e/585774d4-7a5d-4caf-9fb3-8b49f8916ee4.png",
+        "start_date": null,
+        "stripe_account_id": "acct_1IguGTAzNd2FjFeP",
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#7BA48E",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": "solofounders",
+        "website": "https://solofounders.com",
+        "youtube_handle": "solofounding",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "America/Los_Angeles"
+      },
+      "start_at": "2026-12-05T17:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-RB0cxZwW8HBzHsu",
+          "avatar_url": "https://images.lumacdn.com/avatars/w9/f17e958a-f2c6-44a2-8d36-763532b9b1ba.jpg",
+          "bio_short": "",
+          "first_name": null,
+          "last_name": null,
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Solo Founders",
+          "tiktok_handle": null,
+          "timezone": null,
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-J43IZn9aqsVBK48",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_18.png",
+          "bio_short": "",
+          "first_name": "Julian",
+          "last_name": "Weisser",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/julianweisser",
+          "name": "Julian Weisser",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "julianweisser",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-tDxeU4ny421BaKI",
+          "avatar_url": "https://images.lumacdn.com/avatars/wz/114e07b0-1732-48aa-8fae-7aa3f25f3885.png",
+          "bio_short": "CEO at PumpGTM.com",
+          "first_name": "Namanyay",
+          "last_name": "G",
+          "instagram_handle": "namanyayg",
+          "is_verified": false,
+          "linkedin_handle": "/in/namanyayg",
+          "name": "Namanyay G",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "NamanyayG",
+          "username": "namanyay",
+          "website": "https://pumpgtm.com",
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-3bQw2UAWnHghTh0",
+      "event": {
+        "api_id": "evt-3bQw2UAWnHghTh0",
+        "calendar_api_id": "cal-TOpA5LAFfuDeFpu",
+        "cover_url": "https://images.lumacdn.com/uploads/lr/8c4511dd-a7f5-4a44-b3d7-477fdf204266.png",
+        "end_at": "2026-12-06T05:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "San Francisco | Claude Community x Release Before Ready",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/ox/70e3d312-c6d0-4b20-b0d8-dcd38e450452.png",
+        "start_at": "2026-12-05T17:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "clauderbr",
+        "user_api_id": "usr-5uXjmVg50yrkc87",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "San Francisco",
+          "city_state": "San Francisco, CA",
+          "sublocality": "Union Square",
+          "country": "United States",
+          "country_code": "US",
+          "region": "California",
+          "region_short": "CA"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 37.788048637067696,
+          "longitude": -122.40625594873475
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "active"
+      },
+      "cover_image": {
+        "colors": [
+          "#d97757",
+          "#faf9f5",
+          "#fba066",
+          "#141413"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#141413",
+              "percentage": 1.7
+            },
+            {
+              "color": "#faf9f5",
+              "percentage": 2.91
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#d97757",
+              "percentage": 89.31
+            },
+            {
+              "color": "#fba066",
+              "percentage": 2.3
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-TOpA5LAFfuDeFpu",
+        "avatar_url": "https://images.lumacdn.com/calendars/sb/13f86667-6d25-4717-9a58-0ccf66e330b2.jpg",
+        "coordinate": null,
+        "cover_image_url": "https://images.lumacdn.com/calendar-cover-images/mm/66d73a89-28f0-4066-9414-e45c999ef863.png",
+        "description_short": "Claude Community Events hosted globally by Claude Community members. Meet others building with Claude and keep thinking. Learn more: https://claude.com/community",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "claudeai",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": "/showcase/claude",
+        "location": null,
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "Claude Community Events",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "claudecommunity",
+        "social_image_url": "https://images.lumacdn.com/calendar-cover-images/ir/719fb140-108a-4357-9ada-a80eb6c653ec.png",
+        "start_date": null,
+        "stripe_account_id": null,
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#d97757",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": "claudeai",
+        "website": "https://claude.ai",
+        "youtube_handle": "anthropic-ai",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-05T17:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-AXFRN0qkuG0PC70",
+          "avatar_url": "https://images.lumacdn.com/uploads/lk/b8d1fa52-56ab-4345-9a6c-17555abd9ce6.jpg",
+          "bio_short": "AI | Claude Ambassador",
+          "first_name": "Ricardo",
+          "last_name": "Lira de la Vega",
+          "instagram_handle": "richlira",
+          "is_verified": false,
+          "linkedin_handle": "/in/ricardolira",
+          "name": "Ricardo Lira de la Vega",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "soyrichlira",
+          "username": "richlira",
+          "website": "https://richlira.dev",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-1EDvB4bwEjpAOVL",
+          "avatar_url": "https://images.lumacdn.com/uploads/l7/77e5cc65-35f2-4707-b258-643e96c23036.png",
+          "bio_short": null,
+          "first_name": "Santiago",
+          "last_name": "Zavala",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/santiago-zavala-47a68b7",
+          "name": "Santiago Zavala",
+          "tiktok_handle": null,
+          "timezone": "America/Mexico_City",
+          "twitter_handle": "dfect",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-REZ5fvUvWuBOIrw",
+          "avatar_url": "https://images.lumacdn.com/uploads/vl/7de77883-65fb-4aee-ad99-fd12569dc7c7.jpg",
+          "bio_short": "",
+          "first_name": "Regina",
+          "last_name": "Zurutuza Guízar",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/regina-zurutuza-20018b64",
+          "name": "Regina Zurutuza",
+          "tiktok_handle": null,
+          "timezone": "America/Mexico_City",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-m6yyJNGXUL8dkmR",
+          "avatar_url": "https://images.lumacdn.com/avatars/hy/534a460e-690d-4c5c-a8e1-3f7b4cb9bbbc.png",
+          "bio_short": null,
+          "first_name": "Dhruv",
+          "last_name": "Kanetkar",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/dhruv-kanetkar",
+          "name": "Dhruv Kanetkar",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "DKanetkar",
+          "username": null,
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-cRrzfwyC8O4Uiap",
+          "avatar_url": "https://images.lumacdn.com/uploads/tr/2098a588-f92a-425d-811d-e34c8ec1a24f.jpg",
+          "bio_short": "Partner, 500 Global",
+          "first_name": "Damaris",
+          "last_name": "Mendoza Loera",
+          "instagram_handle": "damarismendozaloera",
+          "is_verified": false,
+          "linkedin_handle": "/in/damaris-mendoza-loera",
+          "name": "Damaris Mendoza Loera",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "damarismendozal",
+          "username": "damaris",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-w3unuUyvK5O5KG0",
+          "avatar_url": "https://images.lumacdn.com/uploads/0a/e1269f33-cacc-409d-aaf2-10a40d127e47.jpg",
+          "bio_short": "Building at Finix | Pushing Payments | President of VC Unleashed",
+          "first_name": "Nilton",
+          "last_name": "Serva",
+          "instagram_handle": "niltonserva",
+          "is_verified": false,
+          "linkedin_handle": "/in/NiltonServa",
+          "name": "Nilton Serva",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "NiltonServa",
+          "username": "NiltonServa",
+          "website": "https://zcal.co/niltonserva",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-LxySrPpYjCuryGy",
+          "avatar_url": "https://images.lumacdn.com/uploads/dj/ab3aa079-ddb5-4cd5-b885-02ac128605af.png",
+          "bio_short": "Finix is a full-stack payments platform for startups and growing businesses. One API to accept payments, embed them, and send payouts.",
+          "first_name": "",
+          "last_name": "",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/company/finix-payments",
+          "name": "Finix",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "finix",
+          "username": "finix",
+          "website": "https://finix.com/",
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": true,
+        "spots_remaining": 0,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "registration_availability": "waitlist",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": true,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-0zGu9ZSXHIuDwyl",
+      "event": {
+        "api_id": "evt-0zGu9ZSXHIuDwyl",
+        "calendar_api_id": "cal-qSyt7EAAjUBPYon",
+        "cover_url": "https://images.lumacdn.com/uploads/2a/494c0e54-d5f8-414b-a789-4f8d87265f26.png",
+        "end_at": "2026-12-06T02:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Sapiens: A hackathon for human intelligence",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/wi/4ea30f97-953f-4a63-b7d7-109e2f1452a7.png",
+        "start_at": "2026-12-05T17:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "utnutt5f",
+        "user_api_id": "usr-ZSeU6FBIoaOva0h",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "Entrepreneurs First",
+          "country": "United States",
+          "place_id": "ChIJ0SMYUgCBhYARquYKimp7nR8",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "",
+          "sublocality": "Rincon Hill",
+          "country_code": "US",
+          "full_address": "Entrepreneurs First, 501 Folsom St, San Francisco, CA 94105, USA",
+          "region_short": "CA",
+          "short_address": "501 Folsom St, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.7869785,
+            "longitude": -122.39447000000001
+          },
+          "apple_maps_place_id": "I4DDFDD9225831F13",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.39447000000001,
+          "latitude": 37.7869785
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#4c3c2c"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#4c3c2d",
+              "percentage": 21.64
+            },
+            {
+              "color": "#463729",
+              "percentage": 14.7
+            },
+            {
+              "color": "#524130",
+              "percentage": 14.33
+            }
+          ],
+          "vibrant": []
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-qSyt7EAAjUBPYon",
+        "avatar_url": "https://images.lumacdn.com/uploads/b8/3b9391af-1917-484b-88bc-2b02943697cf.jpg",
+        "coordinate": null,
+        "cover_image_url": "https://images.lumacdn.com/uploads/8q/ec8b663a-a987-41ed-9ea7-4c648a5a4147.png",
+        "description_short": "",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": null,
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": "/company/529labs",
+        "location": null,
+        "luma_plan": "free",
+        "luma_plus_active": false,
+        "meta_pixel_id": null,
+        "name": "The 529 Club",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": null,
+        "social_image_url": "https://images.lumacdn.com/uploads/qn/4a37d266-c37b-4631-9199-c80d429afd2b.jpg",
+        "start_date": null,
+        "stripe_account_id": null,
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#628fb8",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": null,
+        "website": "https://529labs.ai/",
+        "youtube_handle": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-05T17:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ZSeU6FBIoaOva0h",
+          "avatar_url": "https://images.lumacdn.com/uploads/l0/e2ef88c9-3aad-46f9-94a5-e0717e8d0d76.jpg",
+          "bio_short": "",
+          "first_name": "Rex",
+          "last_name": "Heng",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/rexheng",
+          "name": "Rex",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "rexpeas",
+          "username": "rexheng",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-noelMnRNMwogTJN",
+          "avatar_url": "https://images.lumacdn.com/uploads/63/be617a63-2e2f-46a8-89ec-2d02048766ab.png",
+          "bio_short": null,
+          "first_name": "Zheng",
+          "last_name": "Feng",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/kwokzhengfeng",
+          "name": "Zheng Feng",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-GDEmww9xmH1lT2e",
+          "avatar_url": "https://images.lumacdn.com/uploads/is/83c5686e-5fda-480d-927d-1cb8994e3a96.jpg",
+          "bio_short": "",
+          "first_name": "Yash",
+          "last_name": "Alluri",
+          "instagram_handle": "yash_varmaaaa",
+          "is_verified": false,
+          "linkedin_handle": "/in/yashalluri",
+          "name": "Yash Alluri",
+          "tiktok_handle": null,
+          "timezone": "America/New_York",
+          "twitter_handle": "yashallurii",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-GZi7D7TlZ2PFCLZ",
+          "avatar_url": "https://images.lumacdn.com/uploads/d6/73d03755-b540-4846-a83a-d41659dab032.jpg",
+          "bio_short": "Never saved anything for the swim back",
+          "first_name": "Kentaro",
+          "last_name": "Lee",
+          "instagram_handle": "kent_nl",
+          "is_verified": false,
+          "linkedin_handle": "/in/kentarolee",
+          "name": "Kentaro Lee",
+          "tiktok_handle": null,
+          "timezone": "Europe/Paris",
+          "twitter_handle": null,
+          "username": "kentarolee",
+          "website": "https://open.substack.com/pub/kentarolee",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-wAABbJLdCfkZabD",
+          "avatar_url": "https://images.lumacdn.com/uploads/3g/5c2bc44c-1e44-47cf-861e-f5834b347be9.png",
+          "bio_short": null,
+          "first_name": "Maya",
+          "last_name": "Galindo",
+          "instagram_handle": "mayagalindo1",
+          "is_verified": false,
+          "linkedin_handle": "/in/maya-galindo",
+          "name": "Maya Galindo",
+          "tiktok_handle": null,
+          "timezone": "America/New_York",
+          "twitter_handle": "mayagalindob",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": 165,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "registration_availability": "open",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-RPvejHiNEt7mB1P",
+      "event": {
+        "api_id": "evt-RPvejHiNEt7mB1P",
+        "calendar_api_id": "cal-tm9upf3iiyhO1AX",
+        "cover_url": "https://images.lumacdn.com/uploads/4j/0839643e-1808-46b5-adaa-8ba5a58c14ec.jpg",
+        "end_at": "2026-12-06T00:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Zip x SŌHN | Fuel your flow pop-up",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/11/0994d0e1-a883-4328-ac00-7e87e31e309d.png",
+        "start_at": "2026-12-05T17:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "7j43kr3g",
+        "user_api_id": "usr-FBnOtabAxsQvfYg",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "SOHN",
+          "country": "United States",
+          "place_id": "ChIJH6ixN1F_j4ARNHU1HfGU_KY",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "",
+          "sublocality": "Dogpatch",
+          "country_code": "US",
+          "full_address": "SOHN, 2535 3rd St, San Francisco, CA 94107, USA",
+          "region_short": "CA",
+          "short_address": "2535 3rd St, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.757324,
+            "longitude": -122.3879397
+          },
+          "apple_maps_place_id": "I45E7F25A93842D73",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.3879397,
+          "latitude": 37.757324
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#040404",
+          "#eee9e2",
+          "#5b3110"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#040404",
+              "percentage": 25.95
+            },
+            {
+              "color": "#eee9e2",
+              "percentage": 14.52
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#5b3110",
+              "percentage": 3.33
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-tm9upf3iiyhO1AX",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/community_avatar_23.png",
+        "coordinate": null,
+        "cover_image_url": null,
+        "description_short": null,
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": null,
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": null,
+        "luma_plan": "free",
+        "luma_plus_active": false,
+        "meta_pixel_id": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-FBnOtabAxsQvfYg",
+        "refund_policy": null,
+        "slug": null,
+        "social_image_url": null,
+        "start_date": null,
+        "stripe_account_id": null,
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#F31A7C",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": null,
+        "website": null,
+        "youtube_handle": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-FBnOtabAxsQvfYg",
+          "avatar_url": "https://images.lumacdn.com/uploads/uo/afed34a7-b750-47a6-9663-9aa93966e90c.png",
+          "bio_short": null,
+          "first_name": "Zip",
+          "last_name": "Events",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/company/theziphq",
+          "name": "Zip Events",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "theziphq",
+          "username": "zipevents",
+          "website": "https://www.zip.com",
+          "youtube_handle": "ziphq"
+        },
+        "timezone": null
+      },
+      "start_at": "2026-12-05T17:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-FBnOtabAxsQvfYg",
+          "avatar_url": "https://images.lumacdn.com/uploads/uo/afed34a7-b750-47a6-9663-9aa93966e90c.png",
+          "bio_short": null,
+          "first_name": "Zip",
+          "last_name": "Events",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/company/theziphq",
+          "name": "Zip Events",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "theziphq",
+          "username": "zipevents",
+          "website": "https://www.zip.com",
+          "youtube_handle": "ziphq"
+        },
+        {
+          "api_id": "usr-hwSQCZdEPZcAYel",
+          "avatar_url": "https://images.lumacdn.com/uploads/sd/ead34c52-8f65-4168-b971-e75c76cab223.jpg",
+          "bio_short": null,
+          "first_name": "Aleene",
+          "last_name": "Webber",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Aleene Webber",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-ZsGurmcDXdq2bMK",
+          "avatar_url": "https://images.lumacdn.com/uploads/0l/143424ac-396c-4891-b8bf-a568fce57857.jpg",
+          "bio_short": "",
+          "first_name": "Cathy",
+          "last_name": "Kwon",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/cathy-kwon",
+          "name": "Cathy Kwon",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "cathykwon",
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 153,
+      "ticket_count": 153,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [
+        {
+          "api_id": "usr-q9v0MhlGr94JFo7",
+          "avatar_url": "https://images.lumacdn.com/uploads/wr/d9c46f48-edfb-492a-aae1-4af6542ad46f.jpg",
+          "bio_short": "",
+          "first_name": "Joshua",
+          "last_name": "Elkington",
+          "instagram_handle": "elkingtonxy",
+          "is_verified": false,
+          "linkedin_handle": "/in/elkingtonjoshua",
+          "name": "Joshua Elkington",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "elkingtonxy",
+          "username": "elkington",
+          "website": "https://elkingtonxy.com",
+          "youtube_handle": "elkingtonxy"
+        },
+        {
+          "api_id": "usr-y0DGCBgncGrxHsT",
+          "avatar_url": "https://images.lumacdn.com/uploads/hp/8582ae5f-d2aa-41f6-8d49-3fec9717d790.jpg",
+          "bio_short": "x.com/longhdo",
+          "first_name": "Long",
+          "last_name": "Do",
+          "instagram_handle": "ha_l25",
+          "is_verified": false,
+          "linkedin_handle": "/in/longdo1",
+          "name": "Long Do",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "longhdo",
+          "username": "longdo",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-WZlASx4Sxpa9oc6",
+          "avatar_url": "https://images.lumacdn.com/uploads/f9/d5a2cafa-8a1c-4f95-ba2f-e5dd56afc1cb.jpg",
+          "bio_short": "Minerva University",
+          "first_name": "Yeeun",
+          "last_name": "Kim",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/yeeun-kim-34b4663a8",
+          "name": "Yeeun Kim",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "y33unx",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-EadqM1toXJVv95l",
+          "avatar_url": "https://images.lumacdn.com/uploads/2e/f860684b-bf8e-4e29-b9c7-80852a1c4764.png",
+          "bio_short": "Co-Founder of VC backed AI company Sotira",
+          "first_name": "Amrita",
+          "last_name": "Bhasin",
+          "instagram_handle": "amritakbhasin",
+          "is_verified": false,
+          "linkedin_handle": "/in/amrita-bhasin",
+          "name": "Amrita Bhasin",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "amritakbhasin",
+          "username": "amritabhasin",
+          "website": "https://amritabhasin.com",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-OYwj9tO8GIR4SLj",
+          "avatar_url": "https://images.lumacdn.com/avatars/wb/a7291d5b-7dbb-4a26-8f29-20a8171e7eab.jpg",
+          "bio_short": "",
+          "first_name": "Uliana",
+          "last_name": "Evseeva",
+          "instagram_handle": "bisousetbisous",
+          "is_verified": false,
+          "linkedin_handle": "/in/uliana-evseeva",
+          "name": "Uliana Evseeva",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-n77CiQ1UO7Nkmoj",
+          "avatar_url": "https://images.lumacdn.com/avatars/y0/46a277f7-b8bd-40c2-8533-8e10c75162e8",
+          "bio_short": "producer at https://sfvibe.fun\nAgentic Payment >> https://anchae.dev",
+          "first_name": "Eugene",
+          "last_name": "J",
+          "instagram_handle": "sf_ironman",
+          "is_verified": false,
+          "linkedin_handle": "/in/ekjoo",
+          "name": "Eugene J",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "jooddang",
+          "username": "jooddang",
+          "website": "https://sfvibe.fun",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-ftJmtqVnofsyEEX",
+          "avatar_url": "https://images.lumacdn.com/uploads/6c/00cccbaf-7497-438b-8106-530e337e465b.jpg",
+          "bio_short": "",
+          "first_name": "Simon",
+          "last_name": "Shu",
+          "instagram_handle": "simon_shuu",
+          "is_verified": false,
+          "linkedin_handle": "/in/yuchengshu",
+          "name": "Simon Shu",
+          "tiktok_handle": null,
+          "timezone": "America/Fortaleza",
+          "twitter_handle": "simonlivva",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-NM9pSy1aJQLha6B",
+          "avatar_url": "https://images.lumacdn.com/avatars/4o/1977df82-abde-4512-acde-d21500498408",
+          "bio_short": "GenAI, VR, consumer first product",
+          "first_name": "olivia",
+          "last_name": "Meng",
+          "instagram_handle": "oliviameng",
+          "is_verified": false,
+          "linkedin_handle": "/in/oliviameng",
+          "name": "olivia Meng",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "oliviaxmeng",
+          "username": null,
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-tU4xllVSBYkOHhp",
+          "avatar_url": "https://images.lumacdn.com/avatars/i6/1919eb86-3629-45a7-b8fd-f70f01d3cd8d.jpg",
+          "bio_short": "",
+          "first_name": "Nguyen",
+          "last_name": "Dan",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/dannguyen301",
+          "name": "Dan",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-CCX86JaaGCnKAjp",
+          "avatar_url": "https://images.lumacdn.com/uploads/m4/56d469e6-4e0c-4acb-84c9-d3e49b0d6fe2.jpg",
+          "bio_short": "",
+          "first_name": "Bernard",
+          "last_name": "Wang",
+          "instagram_handle": "berneezy3",
+          "is_verified": false,
+          "linkedin_handle": "/in/bernard-wang-06004857",
+          "name": "Bernard",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-wYoPm4LlLbQNAed",
+      "event": {
+        "api_id": "evt-wYoPm4LlLbQNAed",
+        "calendar_api_id": "cal-wEbTrVDEgwBVIvP",
+        "cover_url": "https://images.lumacdn.com/uploads/gs/aa8d1ec3-41b1-48e9-aa09-e97677b76704.png",
+        "end_at": "2026-12-06T00:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "MIGAMDO X NULEEP: Experience refined Korean aesthetics | Pop-up & Workshop",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/pv/d061fee5-86f7-4ab0-ad04-235cc3c172c5.png",
+        "start_at": "2026-12-05T18:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "a6qg9ooo",
+        "user_api_id": "usr-iUDUmyDsdkjNEXf",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "San Francisco",
+          "city_state": "San Francisco, CA",
+          "sublocality": "Fort Mason",
+          "country": "United States",
+          "country_code": "US",
+          "region": "California",
+          "region_short": "CA"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 37.80918428128896,
+          "longitude": -122.43079881195858
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#8c8b8b",
+          "#181718",
+          "#be2230"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#181718",
+              "percentage": 11.97
+            },
+            {
+              "color": "#8c8b8b",
+              "percentage": 16.28
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#be2230",
+              "percentage": 2.15
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-wEbTrVDEgwBVIvP",
+        "avatar_url": "https://images.lumacdn.com/uploads/0p/53e89b69-790c-4ac6-bde4-128b387a4451.png",
+        "coordinate": {
+          "longitude": -122.41941550000001,
+          "latitude": 37.7749295
+        },
+        "cover_image_url": "https://images.lumacdn.com/uploads/vg/cbfc4e6b-588d-4f86-9278-abd88b521d63.png",
+        "description_short": "Open the door. Step out. MIGAMDO is a curated place to experience Korean refined aesthetics for your everyday life. Discover new tastes and beauty from authentic Korean lifestyle brands and workshops.",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "migamdo_official",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+          "timezone": "America/Los_Angeles",
+          "country_code": "US"
+        },
+        "luma_plan": "free",
+        "luma_plus_active": false,
+        "meta_pixel_id": null,
+        "name": "MIGAMDO",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "migamdo",
+        "social_image_url": "https://images.lumacdn.com/uploads/h2/d2d66ef7-2e43-4501-9d7b-c1edaf6f6217.png",
+        "start_date": null,
+        "stripe_account_id": "acct_1UL2vGCv3oich9uU",
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#000000",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": null,
+        "website": null,
+        "youtube_handle": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "America/Los_Angeles"
+      },
+      "start_at": "2026-12-05T18:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-FOqzBXRRdkiF28z",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_44.png",
+          "bio_short": "",
+          "first_name": "Yousun",
+          "last_name": "Do",
+          "instagram_handle": "you_sunny_",
+          "is_verified": false,
+          "linkedin_handle": "/in/yousun-do",
+          "name": "Yousun",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-a72L2E0rdF4js9d",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_5.png",
+          "bio_short": null,
+          "first_name": "Grace",
+          "last_name": "Park",
+          "instagram_handle": "Notavailable",
+          "is_verified": false,
+          "linkedin_handle": "/in/grace-park-la",
+          "name": "Grace Park",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-En64FziZGo1DdfB",
+          "avatar_url": "https://cdn.lu.ma/avatars-default/avatar_43.png",
+          "bio_short": null,
+          "first_name": "Aaron",
+          "last_name": "Sagong",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Aaron Sagong",
+          "tiktok_handle": null,
+          "timezone": "Asia/Seoul",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-IA7C7VUW8saqjBu",
+          "avatar_url": "https://images.lumacdn.com/uploads/6v/3b9f98f6-b321-48da-9153-ad7f468df411.png",
+          "bio_short": "Open the door. Step out.",
+          "first_name": "Yoonjin",
+          "last_name": "Seo",
+          "instagram_handle": "migamdo_official",
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "MIGAMDO",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "migamdo",
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-EanVR97zSbXfECx",
+      "event": {
+        "api_id": "evt-EanVR97zSbXfECx",
+        "calendar_api_id": "cal-twiOosdGMMY66DI",
+        "cover_url": "https://images.lumacdn.com/uploads/ca/b1cc0021-aed2-463a-be77-0a3e1763225b.png",
+        "end_at": "2026-12-05T22:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "creative technologist holiday market",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/9i/201b7fd2-2fd1-4d0e-afdc-24a4e67d934a.png",
+        "start_at": "2026-12-05T19:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "tiatholiday",
+        "user_api_id": "usr-ADiZP47g1Qi5ogW",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "tiat",
+          "country": "United States",
+          "place_id": "ChIJuVNMjW2BhYARyMagafdnXhY",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "",
+          "sublocality": "Union Square",
+          "country_code": "US",
+          "full_address": "tiat, 151 Powell St, San Francisco, CA 94102, USA",
+          "region_short": "CA",
+          "short_address": "151 Powell St, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.7861601,
+            "longitude": -122.4082452
+          },
+          "apple_maps_place_id": "I30C6A9192ABBAA41",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.4082452,
+          "latitude": 37.7861601
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#08101a",
+          "#d5d5d6",
+          "#f6bc51"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#08101a",
+              "percentage": 60.84
+            },
+            {
+              "color": "#d5d5d6",
+              "percentage": 6.24
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#f6bc51",
+              "percentage": 3.78
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-twiOosdGMMY66DI",
+        "avatar_url": "https://images.lumacdn.com/calendars/95/077bf97f-9669-4fc2-803e-efc5313b23e5.png",
+        "coordinate": {
+          "longitude": -122.419416,
+          "latitude": 37.77493
+        },
+        "cover_image_url": "https://images.lumacdn.com/calendar-cover-images/8u/afcb863b-8d9a-4f1e-8c58-ee46eaadd1f4.jpg",
+        "description_short": "creative technology in sf",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "tiat.place",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+          "timezone": "America/Los_Angeles",
+          "country_code": "US"
+        },
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "tiat (the intersection of art & technology)",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "tiat",
+        "social_image_url": "https://images.lumacdn.com/calendar-cover-images/3w/ba872cb3-fc4f-4f25-8eae-a9a03a77ee54.jpg",
+        "start_date": null,
+        "stripe_account_id": "acct_1SAJU4Ikz8eNXoEn",
+        "tax_config": null,
+        "tiktok_handle": "tiat.place",
+        "tint_color": "#1e481f",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": "tiatplace",
+        "website": "https://tiat.place/",
+        "youtube_handle": "tiatplace",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "America/Los_Angeles"
+      },
+      "start_at": "2026-12-05T19:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-ADiZP47g1Qi5ogW",
+          "avatar_url": "https://images.lumacdn.com/avatars/a8/78524e52-9d2d-4233-ab9c-94c2f3896e56.jpg",
+          "bio_short": "",
+          "first_name": "Ash",
+          "last_name": "herr",
+          "instagram_handle": "empowa",
+          "is_verified": false,
+          "linkedin_handle": "/in/ashherr",
+          "name": "ash",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "imempowa",
+          "username": "empowa",
+          "website": "https://tiat.place",
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": null,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-lyi74nG6U72UK9v",
+      "event": {
+        "api_id": "evt-lyi74nG6U72UK9v",
+        "calendar_api_id": "cal-Y0noyPbsRy5lqa2",
+        "cover_url": "https://images.lumacdn.com/uploads/jk/0ef7e679-75cf-4a35-bba7-ffbe5651c42d.png",
+        "end_at": "2026-12-06T02:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "END OF YEAR DAY BOX",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/h8/ee3df6bb-df45-41fb-83c6-1983930983d1.png",
+        "start_at": "2026-12-05T21:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "8v6qsnrc",
+        "user_api_id": "usr-pqDQEbGn0MgH3LV",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "Peacekeeper",
+          "country": "United States",
+          "place_id": "ChIJ3cZnD_yBhYARpLm04mRHNxQ",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "",
+          "sublocality": "Lower Nob Hill",
+          "country_code": "US",
+          "full_address": "Peacekeeper, 925 Bush St, San Francisco, CA 94109, USA",
+          "region_short": "CA",
+          "short_address": "925 Bush St, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.7895456,
+            "longitude": -122.4125292
+          },
+          "apple_maps_place_id": "I4F33C908300AFAF",
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.4125292,
+          "latitude": 37.7895456
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#6a6a6c",
+          "#7d7e7f",
+          "#545456",
+          "#404142"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#6a6a6c",
+              "percentage": 14.52
+            },
+            {
+              "color": "#7d7e7f",
+              "percentage": 12.66
+            },
+            {
+              "color": "#545456",
+              "percentage": 12.49
+            },
+            {
+              "color": "#404142",
+              "percentage": 8.38
+            },
+            {
+              "color": "#fefefe",
+              "percentage": 4.14
+            }
+          ],
+          "vibrant": []
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-Y0noyPbsRy5lqa2",
+        "avatar_url": "https://cdn.lu.ma/avatars-default/community_avatar_16.png",
+        "coordinate": null,
+        "cover_image_url": null,
+        "description_short": null,
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": null,
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": null,
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "Personal",
+        "personal_user_api_id": "usr-pqDQEbGn0MgH3LV",
+        "refund_policy": null,
+        "slug": null,
+        "social_image_url": null,
+        "start_date": null,
+        "stripe_account_id": "acct_1T4bLyCW6Y5VadxH",
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#F31A7C",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": null,
+        "website": null,
+        "youtube_handle": null,
+        "is_personal": true,
+        "personal_user": {
+          "api_id": "usr-pqDQEbGn0MgH3LV",
+          "avatar_url": "https://images.lumacdn.com/avatars/9m/aef89f44-719f-45e7-9956-579cdbdb412f.png",
+          "bio_short": "sapphic party series based in sf",
+          "first_name": "BOX",
+          "last_name": "SF",
+          "instagram_handle": "boxx.sf",
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "BOX SF",
+          "tiktok_handle": "boxx.sf",
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "BOXX_SF",
+          "website": "https://boxparty.vercel.app",
+          "youtube_handle": null
+        },
+        "timezone": null
+      },
+      "start_at": "2026-12-05T21:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-pqDQEbGn0MgH3LV",
+          "avatar_url": "https://images.lumacdn.com/avatars/9m/aef89f44-719f-45e7-9956-579cdbdb412f.png",
+          "bio_short": "sapphic party series based in sf",
+          "first_name": "BOX",
+          "last_name": "SF",
+          "instagram_handle": "boxx.sf",
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "BOX SF",
+          "tiktok_handle": "boxx.sf",
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "BOXX_SF",
+          "website": "https://boxparty.vercel.app",
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": {
+          "cents": 2200,
+          "currency": "usd",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": 65,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-pDX51oAO5bAquFR",
+      "event": {
+        "api_id": "evt-pDX51oAO5bAquFR",
+        "calendar_api_id": "cal-TOpA5LAFfuDeFpu",
+        "cover_url": "https://images.lumacdn.com/uploads/3l/82864a08-1d30-41e2-9d92-aa84d3d96eda.png",
+        "end_at": "2026-12-06T03:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": false,
+        "social_image_url": "https://images.lumacdn.com/event-social/pw/2d9de735-5ca2-42c6-a6f4-c9793d6e2e26.png",
+        "start_at": "2026-12-06T00:30:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "claude-9us2",
+        "user_api_id": null,
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "San Francisco",
+          "city_state": "San Francisco, CA",
+          "sublocality": "Mission District",
+          "country": "United States",
+          "country_code": "US",
+          "region": "California",
+          "region_short": "CA"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 37.767995373974884,
+          "longitude": -122.41570036353973
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "active"
+      },
+      "cover_image": {
+        "colors": [
+          "#d97757",
+          "#faf9f5",
+          "#151413"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#151413",
+              "percentage": 2.69
+            },
+            {
+              "color": "#faf9f5",
+              "percentage": 3.35
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#d97757",
+              "percentage": 93.24
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-TOpA5LAFfuDeFpu",
+        "avatar_url": "https://images.lumacdn.com/calendars/sb/13f86667-6d25-4717-9a58-0ccf66e330b2.jpg",
+        "coordinate": null,
+        "cover_image_url": "https://images.lumacdn.com/calendar-cover-images/mm/66d73a89-28f0-4066-9414-e45c999ef863.png",
+        "description_short": "Claude Community Events hosted globally by Claude Community members. Meet others building with Claude and keep thinking. Learn more: https://claude.com/community",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "claudeai",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": "/showcase/claude",
+        "location": null,
+        "luma_plan": "plus",
+        "luma_plus_active": true,
+        "meta_pixel_id": null,
+        "name": "Claude Community Events",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "claudecommunity",
+        "social_image_url": "https://images.lumacdn.com/calendar-cover-images/ir/719fb140-108a-4357-9ada-a80eb6c653ec.png",
+        "start_date": null,
+        "stripe_account_id": null,
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#d97757",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": "claudeai",
+        "website": "https://claude.ai",
+        "youtube_handle": "anthropic-ai",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2026-12-06T00:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-pTSqvGpx4IjxV7P",
+          "avatar_url": "https://images.lumacdn.com/avatars/eu/3a75e661-3eb9-4fb0-8433-cebcdc9ce805.jpg",
+          "bio_short": "Founder @ BioKEA; Biodiversity + Genomics + AI",
+          "first_name": "Sean",
+          "last_name": "Jungbluth",
+          "instagram_handle": "seanjungbluth",
+          "is_verified": false,
+          "linkedin_handle": "/in/sean-jungbluth-2230b314",
+          "name": "Sean Jungbluth",
+          "tiktok_handle": null,
+          "timezone": "America/New_York",
+          "twitter_handle": "seanjungbluth",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-2UOrmiN6cMQfFFs",
+          "avatar_url": "https://images.lumacdn.com/uploads/uh/f9d370d8-ec52-4d02-aad2-0de520e8b9cd.png",
+          "bio_short": "Always cooking up something for the SF community",
+          "first_name": "Michael",
+          "last_name": "Raspuzzi",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/michael-raspuzzi-b3409194",
+          "name": "Michael Raspuzzi",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "michaelraspuzzi",
+          "username": null,
+          "website": "https://www.raspuzzi.com",
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 0,
+      "ticket_count": 0,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": true,
+        "spots_remaining": 0,
+        "is_near_capacity": false,
+        "require_approval": true
+      },
+      "registration_availability": "waitlist",
+      "featured_guests": [],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": true,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    },
+    {
+      "api_id": "evt-PtiJAdweblhLoB9",
+      "event": {
+        "api_id": "evt-PtiJAdweblhLoB9",
+        "calendar_api_id": "cal-MHpdfE8wnBHwUsA",
+        "cover_url": "https://images.lumacdn.com/uploads/ug/72ad38a3-e48f-47fa-8c9b-27b3b236c4bc.png",
+        "end_at": "2026-12-06T07:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "Fug Studio Presents: Splanc Launch Party + Studio Fundraiser",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/we/52c86b36-8620-4132-8164-65195a98a223.png",
+        "start_at": "2026-12-06T01:00:00.000Z",
+        "timezone": "America/Los_Angeles",
+        "url": "3qke9mih",
+        "user_api_id": "usr-a8e4vYkhWoVb7UT",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "San Francisco",
+          "type": "google",
+          "region": "California",
+          "address": "1745 Yosemite Ave",
+          "country": "United States",
+          "place_id": "ChIJEyij6Rt_j4AREvycNNCh8fk",
+          "localized": null,
+          "city_state": "San Francisco, CA",
+          "description": "",
+          "sublocality": "Bayview",
+          "country_code": "US",
+          "full_address": "1745 Yosemite Ave, San Francisco, CA 94124, USA",
+          "region_short": "CA",
+          "short_address": "1745 Yosemite Ave, San Francisco",
+          "place_coordinate": {
+            "latitude": 37.7281488,
+            "longitude": -122.39450309999998
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": -122.39450309999998,
+          "latitude": 37.7281488
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "cover_image": {
+        "colors": [
+          "#0f0e18",
+          "#f3f3dc",
+          "#69afc9",
+          "#af549d"
+        ],
+        "palette": {
+          "neutral": [
+            {
+              "color": "#0f0e18",
+              "percentage": 52.6
+            },
+            {
+              "color": "#f3f3dc",
+              "percentage": 5.72
+            }
+          ],
+          "vibrant": [
+            {
+              "color": "#fae71c",
+              "percentage": 3.64
+            },
+            {
+              "color": "#af549d",
+              "percentage": 1.07
+            },
+            {
+              "color": "#69afc9",
+              "percentage": 1.87
+            },
+            {
+              "color": "#e87e64",
+              "percentage": 0.47
+            }
+          ]
+        }
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-MHpdfE8wnBHwUsA",
+        "avatar_url": "https://images.lumacdn.com/uploads/ko/2e14e0a2-9510-483e-b253-4e9d6e66ed0a.png",
+        "coordinate": {
+          "longitude": -122.41941550000001,
+          "latitude": 37.7749295
+        },
+        "cover_image_url": null,
+        "description_short": "San Francisco-based lighting and interaction design studio | Exploring the boundaries between minds | Magic is optional",
+        "end_date": null,
+        "event_submission_restriction": "open",
+        "google_measurement_id": null,
+        "instagram_handle": "fug.studio_",
+        "is_blocked": false,
+        "is_verified": false,
+        "launch_status": "launched",
+        "linkedin_handle": null,
+        "location": {
+          "city": "San Francisco",
+          "region": "California",
+          "country": "United States",
+          "place_id": "ChIJIQBpAG2ahYAR_6128GcTUEo",
+          "timezone": "America/Los_Angeles",
+          "country_code": "US"
+        },
+        "luma_plan": "free",
+        "luma_plus_active": false,
+        "meta_pixel_id": null,
+        "name": "FugStudio",
+        "personal_user_api_id": null,
+        "refund_policy": null,
+        "slug": "fugstudio",
+        "social_image_url": null,
+        "start_date": null,
+        "stripe_account_id": "acct_1TyFEaRj4rmWPRAq",
+        "tax_config": null,
+        "tiktok_handle": null,
+        "tint_color": "#151515",
+        "track_meta_ads_from_luma": false,
+        "twitter_handle": null,
+        "website": "https://fug.studio",
+        "youtube_handle": "StudioFug",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "America/Los_Angeles"
+      },
+      "start_at": "2026-12-06T01:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-a8e4vYkhWoVb7UT",
+          "avatar_url": "https://images.lumacdn.com/uploads/8l/5fe01632-1f87-4bd0-a5e2-2fcb7bd313c9.jpg",
+          "bio_short": null,
+          "first_name": "Kevin",
+          "last_name": "Balke",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Kevin Balke",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "guest_count": 90,
+      "ticket_count": 90,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "is_sold_out": false,
+        "spots_remaining": 110,
+        "is_near_capacity": false,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "featured_guests": [
+        {
+          "api_id": "usr-Zhy1YoSj8EtZsgm",
+          "avatar_url": "https://images.lumacdn.com/uploads/jc/93433083-3db0-4ceb-b9fc-4b42acc1c5c8.jpg",
+          "bio_short": null,
+          "first_name": "Jayant",
+          "last_name": "Siktia",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/jayantsiktia",
+          "name": "Jayant Siktia",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "jayantsiktia",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-mmNRokJj7wbVNgm",
+          "avatar_url": "https://images.lumacdn.com/avatars/bm/34eedb5b-4033-4ef1-9a71-0b2ca366317a.jpg",
+          "bio_short": "CEO @ Companion Intelligence",
+          "first_name": "Liam",
+          "last_name": "Broza",
+          "instagram_handle": "liambroza",
+          "is_verified": false,
+          "linkedin_handle": "/in/broza",
+          "name": "Liam Broza",
+          "tiktok_handle": "liambroza",
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "liambroza",
+          "username": "liambroza",
+          "website": "https://lliambroza.com",
+          "youtube_handle": "liambroza"
+        },
+        {
+          "api_id": "usr-ubbExjeCvVUP3Hc",
+          "avatar_url": "https://images.lumacdn.com/avatars/77/d2755b5c-dc9d-4a1a-9fa6-7e64801916e6",
+          "bio_short": "Art, programming, boxing, chess, history, language learning",
+          "first_name": "Aaron",
+          "last_name": "Fung",
+          "instagram_handle": "aaronfn22",
+          "is_verified": false,
+          "linkedin_handle": "/in/aaron-fung-bb0a3875",
+          "name": "Aaron",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "aaronhfung",
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-BDwCI9QcmWb76CZ",
+          "avatar_url": "https://images.lumacdn.com/avatars/jp/7c89d480-33c4-45dc-8724-87ee447352d3",
+          "bio_short": "Tech that empowers humanity for a better future.",
+          "first_name": "Abbey",
+          "last_name": "Yousfi",
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": "/in/abderrahimyousfi",
+          "name": "Yousfi",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "yousfi",
+          "username": "Yousfi",
+          "website": null,
+          "youtube_handle": ""
+        },
+        {
+          "api_id": "usr-bRbtie87HrF1dOB",
+          "avatar_url": "https://images.lumacdn.com/uploads/be/a139737e-55f7-4d61-8989-450ec2a5f8d6.jpg",
+          "bio_short": "Mayor of Fun",
+          "first_name": "Doris",
+          "last_name": "Le",
+          "instagram_handle": "dspirit02",
+          "is_verified": false,
+          "linkedin_handle": "/in/dorisle02",
+          "name": "Doris Le",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-QHIH0f2gFhXce4U",
+          "avatar_url": "https://images.lumacdn.com/avatars/d8/4a484fe4-49a1-48a1-a86a-a39b68481647.webp",
+          "bio_short": "Biotech + AI builder with Sensebeen and Danger Labs \n\nI also produce and organize tech + biotech events across the Bay Area.",
+          "first_name": "Sid",
+          "last_name": "Senthilkumar",
+          "instagram_handle": "hopelesslystoic",
+          "is_verified": false,
+          "linkedin_handle": "/in/sidkrishnasenthilkumar",
+          "name": "Sid Senthilkumar",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "hopelesslystoic",
+          "username": "hopelesslystoic",
+          "website": "https://sid-senthilkumar.github.io",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-n92t3nUi1unFDuY",
+          "avatar_url": "https://images.lumacdn.com/uploads/b8/07d2c22b-8f0e-4bfe-bbd5-b974fa186631.jpg",
+          "bio_short": "Founder of PRAVIEL (ancient language learning app). AI/ML engineer/researcher of over a decade. Into philosophy, history, music theory, math",
+          "first_name": "Anthony",
+          "last_name": "Mercer",
+          "instagram_handle": "anthonius_merx",
+          "is_verified": false,
+          "linkedin_handle": "/in/tonymercer",
+          "name": "Anthony Mercer",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": "anthonymerx",
+          "username": "tonymerx",
+          "website": "https://praviel.com/",
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-JM0iCPNGxtoPlfC",
+          "avatar_url": "https://images.lumacdn.com/avatars/qr/96f10545-7313-4c19-bd74-d8df99b1430d.jpg",
+          "bio_short": "Filmmaker from Ukraine",
+          "first_name": "Lana",
+          "last_name": "Shapoval",
+          "instagram_handle": "svitoval",
+          "is_verified": false,
+          "linkedin_handle": "/in/lana-shapoval",
+          "name": "Lana Shapoval",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": "Lana_Shapoval",
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-QQaSHnZ7PGiDeN3",
+          "avatar_url": "https://images.lumacdn.com/uploads/5e/0997f4a7-43b0-41dd-8a2a-26fd137ee11c.jpg",
+          "bio_short": "@hmx.music\nvocalist, drummer, composer-producer",
+          "first_name": "Miaoxuan",
+          "last_name": "Huang",
+          "instagram_handle": "hmx.music",
+          "is_verified": false,
+          "linkedin_handle": "/in/mx-h",
+          "name": "Miaoxuan",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        },
+        {
+          "api_id": "usr-LpACMIFuhp5hLK9",
+          "avatar_url": "https://images.lumacdn.com/uploads/iv/a5c55bad-1c38-4185-ae55-1d82e35349d8.jpg",
+          "bio_short": "",
+          "first_name": "Carissa",
+          "last_name": null,
+          "instagram_handle": null,
+          "is_verified": false,
+          "linkedin_handle": null,
+          "name": "Carissa",
+          "tiktok_handle": null,
+          "timezone": "America/Los_Angeles",
+          "twitter_handle": null,
+          "username": null,
+          "website": null,
+          "youtube_handle": null
+        }
+      ],
+      "manager_info": null,
+      "guest_info": null,
+      "host_info": null,
+      "waitlist_active": false,
+      "featured_city": {
+        "api_id": "discplace-BDj7GNbGlsF7Cka",
+        "name": "San Francisco",
+        "slug": "sf"
+      }
+    }
+  ],
+  "has_more": true,
+  "next_cursor": "eyJzdiI6IjIwMjYtMTItMDYgMDE6MDA6MDArMDAiLCJmYiI6ImV2dC1QdGlKQWR3ZWJsaExvQjkifQ"
+}
