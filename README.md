@@ -6,6 +6,7 @@
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Zero Browser](https://img.shields.io/badge/runtime-pure--HTTP%20%7C%20zero%20browser-0ea5e9.svg)](#benchmarks)
+[![Glama MCP Server](https://glama.ai/mcp/servers/buffq/luma-mcp/badges/score.svg)](https://glama.ai/mcp/servers/buffq/luma-mcp)
 
 [English](./README.md) | [简体中文](./README_CN.md)
 
@@ -191,6 +192,19 @@ npm test
 # Run live pure-HTTP smoke test against api.lu.ma (verifies Zod schema + RSS < 200 MB)
 npm run test:live
 ```
+
+---
+
+## Glama MCP Server Listing
+
+`luma-mcp` is listed in the [Glama MCP Server Directory](https://glama.ai/mcp/servers/buffq/luma-mcp):
+
+<a href="https://glama.ai/mcp/servers/buffq/luma-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/buffq/luma-mcp/badge" alt="luma-mcp MCP server" />
+</a>
+
+- Browse all 4 tool definitions and check the automated quality score on [Glama](https://glama.ai/mcp/servers/buffq/luma-mcp)
+- Test the server interactively online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
