@@ -8,6 +8,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Zero Browser](https://img.shields.io/badge/runtime-pure--HTTP%20%7C%20zero%20browser-0ea5e9.svg)](#benchmarks)
 [![Glama MCP Server](https://glama.ai/mcp/servers/buffq/luma-mcp/badges/score.svg)](https://glama.ai/mcp/servers/buffq/luma-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-luma-mcp-e01ace6a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-luma-mcp-e01ace6a)
+
 
 [English](./README.md) | [简体中文](./README_CN.md)
 
