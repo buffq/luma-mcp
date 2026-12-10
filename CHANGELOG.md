@@ -4,6 +4,13 @@ All notable changes to `luma-mcp` are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-10
+
+### Changed
+- Published as scoped public npm package **`@buffq/luma-mcp`** (`publishConfig.access = "public"`) for one-command `npx -y @buffq/luma-mcp serve` execution in Claude Desktop, Cursor, Windsurf, and Antigravity.
+- Updated `README.md` and `README_CN.md` quickstart snippets, MCP config JSON, ESM SDK import paths, and badges.
+- Added `glama.json` and production `Dockerfile` for Glama MCP Directory verification.
+
 ## [1.0.0] - 2026-12-08
 
 ### Added

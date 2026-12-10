@@ -2,10 +2,12 @@
 
 **零 API Key、零无头浏览器的纯 HTTP Luma (`lu.ma` & `luma.com`) CLI、ESM SDK 与本地 Stdio MCP 服务器。**
 
+[![npm version](https://img.shields.io/npm/v/%40buffq%2Fluma-mcp.svg)](https://www.npmjs.com/package/@buffq/luma-mcp)
 [![CI](https://github.com/buffq/luma-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/luma-mcp/actions/workflows/ci.yml)
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Zero Browser](https://img.shields.io/badge/runtime-pure--HTTP%20%7C%20zero%20browser-0ea5e9.svg)](#实测性能对比)
+[![Glama MCP Server](https://glama.ai/mcp/servers/buffq/luma-mcp/badges/score.svg)](https://glama.ai/mcp/servers/buffq/luma-mcp)
 
 [English](./README.md) | [简体中文](./README_CN.md)
 
@@ -51,24 +53,24 @@ flowchart LR
 
 ```bash
 # 离线查看全部 87 个全球城市枢纽与 12 个官方分类
-npx -y luma-mcp hubs
+npx -y @buffq/luma-mcp hubs
 
 # 发现旧金山 & 纽约 AI 活动，并开启 1-hop 主办方官网邮箱提取
-npx -y luma-mcp search --cities sf,nyc --categories ai --limit 10 --emails --format table
+npx -y @buffq/luma-mcp search --cities sf,nyc --categories ai --limit 10 --emails --format table
 
 # 解析单场活动（无缝兼容 lu.ma、luma.com 与裸 slug）
-npx -y luma-mcp event https://lu.ma/finc-demoday --emails
+npx -y @buffq/luma-mcp event https://lu.ma/finc-demoday --emails
 
 # 抓取任意社区/主办方日历的未来或历史活动
-npx -y luma-mcp calendar https://lu.ma/fdotinc --period future --limit 10 --format json
+npx -y @buffq/luma-mcp calendar https://lu.ma/fdotinc --period future --limit 10 --format json
 ```
 
 也可以全局或项目内安装：
 
 ```bash
-npm install -g luma-mcp
+npm install -g @buffq/luma-mcp
 # 或作为项目 SDK 安装
-npm install luma-mcp
+npm install @buffq/luma-mcp
 ```
 
 ---
@@ -84,7 +86,7 @@ npm install luma-mcp
   "mcpServers": {
     "luma": {
       "command": "npx",
-      "args": ["-y", "luma-mcp", "serve"]
+      "args": ["-y", "@buffq/luma-mcp", "serve"]
     }
   }
 }
@@ -130,7 +132,7 @@ import {
   getEvent,
   getCalendarEvents,
   extractCleanEmailsFromHtml
-} from 'luma-mcp';
+} from '@buffq/luma-mcp';
 
 // 1. 发现并富化旧金山与纽约的付费 AI 活动
 const { events, stats, websiteEmailDiscovery } = await discoverEvents({

@@ -193,7 +193,7 @@ describe('CLI — argument parser & formatters', () => {
 describe('CLI — command execution (unit + real bin/luma-mcp.js process)', () => {
   test('real process: node bin/luma-mcp.js --help and --version succeed cleanly', () => {
     const help = execFileSync(process.execPath, [BIN_PATH, '--help'], { encoding: 'utf8' });
-    assert.ok(help.includes('luma-mcp v1.0.0'));
+    assert.ok(help.includes(`luma-mcp v${CLI_VERSION}`));
     assert.ok(help.includes('search [options]'));
     assert.ok(help.includes('serve'));
 

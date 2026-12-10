@@ -2,6 +2,7 @@
 
 **Fast, zero-API-key pure-HTTP Luma (`lu.ma` & `luma.com`) CLI, ESM SDK, and Local Stdio MCP Server.**
 
+[![npm version](https://img.shields.io/npm/v/%40buffq%2Fluma-mcp.svg)](https://www.npmjs.com/package/@buffq/luma-mcp)
 [![CI](https://github.com/buffq/luma-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/luma-mcp/actions/workflows/ci.yml)
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
@@ -52,24 +53,24 @@ Requires **Node.js >= 20**. No API keys, no `.env`, no browser downloads.
 
 ```bash
 # List all 87 global city hubs & 12 categories (instant offline)
-npx -y luma-mcp hubs
+npx -y @buffq/luma-mcp hubs
 
 # Discover upcoming AI events in San Francisco & New York with 1-hop organizer emails
-npx -y luma-mcp search --cities sf,nyc --categories ai --limit 10 --emails --format table
+npx -y @buffq/luma-mcp search --cities sf,nyc --categories ai --limit 10 --emails --format table
 
 # Enrich a single event (supports lu.ma, luma.com, or bare slug)
-npx -y luma-mcp event https://lu.ma/finc-demoday --emails
+npx -y @buffq/luma-mcp event https://lu.ma/finc-demoday --emails
 
 # Pull upcoming or past events from any organizer calendar
-npx -y luma-mcp calendar https://lu.ma/fdotinc --period future --limit 10 --format json
+npx -y @buffq/luma-mcp calendar https://lu.ma/fdotinc --period future --limit 10 --format json
 ```
 
 Or install globally / locally:
 
 ```bash
-npm install -g luma-mcp
+npm install -g @buffq/luma-mcp
 # or inside a project
-npm install luma-mcp
+npm install @buffq/luma-mcp
 ```
 
 ---
@@ -85,7 +86,7 @@ npm install luma-mcp
   "mcpServers": {
     "luma": {
       "command": "npx",
-      "args": ["-y", "luma-mcp", "serve"]
+      "args": ["-y", "@buffq/luma-mcp", "serve"]
     }
   }
 }
@@ -134,7 +135,7 @@ import {
   parseProseMirrorDoc,
   LUMA_PLACES_LIST,
   LUMA_CATEGORIES_LIST
-} from 'luma-mcp';
+} from '@buffq/luma-mcp';
 
 // 1. Discover & enrich paid AI events in SF and NYC
 const { events, stats, websiteEmailDiscovery } = await discoverEvents({

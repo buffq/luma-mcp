@@ -1,13 +1,16 @@
 {
-  "name": "luma-mcp",
-  "version": "1.0.0",
+  "name": "@buffq/luma-mcp",
+  "version": "1.0.2",
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Fast, zero-API-key pure-HTTP Luma (lu.ma / luma.com) CLI, ESM SDK, and local stdio MCP server across 87 global hubs with ProseMirror parsing, hidden guest counts, and 1-hop B2B contact email discovery.",
   "license": "MIT",
   "author": "buffq",
   "repository": {
     "type": "git",
-    "url": "https://github.com/buffq/luma-mcp.git"
+    "url": "git+https://github.com/buffq/luma-mcp.git"
   },
   "homepage": "https://github.com/buffq/luma-mcp#readme",
   "bugs": {
@@ -29,7 +32,7 @@
   "main": "./src/index.js",
   "exports": "./src/index.js",
   "bin": {
-    "luma-mcp": "./bin/luma-mcp.js"
+    "luma-mcp": "bin/luma-mcp.js"
   },
   "files": [
     "bin",
